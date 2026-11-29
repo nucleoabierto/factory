@@ -295,3 +295,10 @@
   Obtenido: «composicion», que nombraba el mecanismo del conjunto y no lo que el usuario instala.
   Corrección: nombrar por lo que el artefacto es para quien lo invoca —«completo» se lee solo—.
   Estado: consolidada
+
+- Id: 20261128T192157
+  Tarea: docs/tasks/156-resolucion-necesidades-frontera.md
+  Esperado: que la verificación del grafo de dependencias preguntara en ambas direcciones —lo declarado se respeta y lo necesario está declarado—.
+  Obtenido: la auditoría verificó solo una dirección —toda referencia cruzada tenía su dependencia declarada— y concluyó el grafo fiel, sin preguntar si invocaciones obligatorias habían quedado clasificadas como opcionales.
+  Corrección: al verificar un modelo declarado contra la realidad, la pregunta completa es bidireccional —conformidad de lo existente con el modelo y suficiencia del modelo para lo necesario—; las invocaciones estructurales a evidencia eran dependencias obvias no declaradas.
+  Estado: consolidada

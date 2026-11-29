@@ -120,4 +120,4 @@ Aprobada por el usuario el 2026-11-26.
 
 - Subagente: 2026-11-28 — Solicita cambios, aplicados y verificados en la misma ronda
 - Usuario (ejecución): 2026-11-28 — Aprueba
-- Usuario (cierre): [fecha] — [Aprueba | Solicita cambios]
+- Usuario (cierre): 2026-11-28 — Aprueba
