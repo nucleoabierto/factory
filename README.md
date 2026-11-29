@@ -100,19 +100,20 @@ teleprompter install nucleoabierto/factory --package ciclo-tareas  # un conjunto
 
 | Conjunto | Piezas | Dependencias |
 |----------|--------|--------------|
-| `gestores` | `actualizar-artefactos`, `consultar-artefactos`, `consultar-lecciones`, `consultar-decisiones`, `operar-changelog`, `operar-experiencias`, `priorizar-lineas` | — |
 | `commit` | `commit` | — |
 | `evidencia` | `investigar`, `prueba-concepto` | — |
 | `redaccion` | `revisar-redaccion`, `pulir-escritura` | — |
-| `direccion` | `planificar`, `planificar-roadmap`, `mantener-roadmap`, `mantener-prd`, `revisar-arquitectura` | `gestores` |
-| `documentacion` | `documentar-dominio`, `documentar-producto`, `documentar-guia-estilo`, `aplicar-guia-estilo`, `decisiones-diseno`, `destilar-lecciones` | `gestores` |
-| `versionado` | `liberar-version`, `mantener-changelog` | `gestores` |
-| `flujo-ideas` | `idea-a-tarea`, `lluvia-de-ideas`, `descubrir-problema`, `proponer-forma-solucion`, `refinar-propuesta`, `crear-tareas` | `gestores`, `direccion` |
-| `ciclo-revision` | `gestionar-pr`, `revisar-pr`, `comentar-pr`, `clasificar-comentarios`, `mejorar-pr` | `gestores`, `commit` |
-| `ciclo-tareas` | `ejecutar-tareas`, `planear-tarea`, `recopilar-contexto`, `evaluar-conectividad`, `planear-implementacion`, `desarrollar-tarea`, `ejecutar-implementacion`, `cerrar-conjunto`, `revisar-implementacion` | `gestores`, `direccion`, `documentacion`, `versionado`, `ciclo-revision`, `flujo-ideas`, `commit` |
-| `completo` | — (composición pura) | los diez conjuntos |
+| `direccion` | `planificar`, `planificar-roadmap`, `mantener-roadmap`, `mantener-prd`, `revisar-arquitectura` + mecánica de artefactos¹ | — |
+| `documentacion` | `documentar-dominio`, `documentar-producto`, `documentar-guia-estilo`, `aplicar-guia-estilo`, `decisiones-diseno`, `destilar-lecciones` + mecánica de artefactos¹ | — |
+| `versionado` | `liberar-version`, `mantener-changelog` + `operar-changelog` | — |
+| `flujo-ideas` | `idea-a-tarea`, `lluvia-de-ideas`, `descubrir-problema`, `proponer-forma-solucion`, `refinar-propuesta`, `crear-tareas` + mecánica de artefactos¹ | `direccion`, `evidencia` |
+| `ciclo-revision` | `gestionar-pr`, `revisar-pr`, `comentar-pr`, `clasificar-comentarios`, `mejorar-pr` + mecánica de artefactos¹ | `commit` |
+| `ciclo-tareas` | `ejecutar-tareas`, `planear-tarea`, `recopilar-contexto`, `evaluar-conectividad`, `planear-implementacion`, `desarrollar-tarea`, `ejecutar-implementacion`, `cerrar-conjunto`, `revisar-implementacion` + mecánica de artefactos¹ | `direccion`, `documentacion`, `versionado`, `ciclo-revision`, `flujo-ideas`, `evidencia`, `commit` |
+| `completo` | — (composición pura) | los nueve conjuntos |
 
-Las dependencias se resuelven solas: instalar `ciclo-tareas` trae también sus siete dependencias transitivas. Cada conjunto se instala en `.agents/skills/` del repositorio destino y trae su propia guía de personalización (`teleprompter guide`).
+¹ La mecánica de artefactos no es un conjunto propio: sus piezas —`actualizar-artefactos`, `consultar-artefactos` y las que cada consumidor necesita (`consultar-lecciones`, `consultar-decisiones`, `priorizar-lineas`…)— viajan como copias independientes dentro de los conjuntos que las consumen.
+
+Las dependencias se resuelven solas: instalar `ciclo-tareas` trae también sus dependencias transitivas. Cada conjunto se instala en `.agents/skills/` del repositorio destino y trae su propia guía de personalización (`teleprompter guide`).
 
 ### Cómo funciona el ciclo de trabajo
 
@@ -135,7 +136,7 @@ De la tarea al pull request:
 ### Estructura del repositorio
 
 ```
-teleprompter.json   Índice de la colección: los once conjuntos instalables
+teleprompter.json   Índice de la colección: los diez conjuntos instalables
 packages/           Los conjuntos de la colección —cada uno con su manifiesto,
                     su PERSONALIZE.md y sus piezas bajo skills/ (SKILL.md + references/)
 docs/architecture-reviews/  Informes de revisión de arquitectura

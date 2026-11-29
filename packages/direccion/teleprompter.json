@@ -9,20 +9,32 @@
   },
   "install": [
     {
-      "source": "skills/planificar/",
-      "target": ".agents/skills/planificar/"
+      "source": "skills/actualizar-artefactos/",
+      "target": ".agents/skills/actualizar-artefactos/"
     },
     {
-      "source": "skills/planificar-roadmap/",
-      "target": ".agents/skills/planificar-roadmap/"
+      "source": "skills/consultar-artefactos/",
+      "target": ".agents/skills/consultar-artefactos/"
+    },
+    {
+      "source": "skills/mantener-prd/",
+      "target": ".agents/skills/mantener-prd/"
     },
     {
       "source": "skills/mantener-roadmap/",
       "target": ".agents/skills/mantener-roadmap/"
     },
     {
-      "source": "skills/mantener-prd/",
-      "target": ".agents/skills/mantener-prd/"
+      "source": "skills/planificar-roadmap/",
+      "target": ".agents/skills/planificar-roadmap/"
+    },
+    {
+      "source": "skills/planificar/",
+      "target": ".agents/skills/planificar/"
+    },
+    {
+      "source": "skills/priorizar-lineas/",
+      "target": ".agents/skills/priorizar-lineas/"
     },
     {
       "source": "skills/revisar-arquitectura/",
@@ -37,12 +49,7 @@
       }
     ]
   },
-  "dependencies": [
-    {
-      "package": "gestores",
-      "version": ">=0.8.0 <1.0.0"
-    }
-  ],
+  "dependencies": [],
   "personalization": "PERSONALIZE.md",
   "metadata": {
     "idioma": "es"

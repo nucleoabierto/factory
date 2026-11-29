@@ -13,7 +13,7 @@
      Al final del archivo, la sección ## Hito 4: Revisión y refinamiento de los conjuntos
 <!-- épica: docs/epics/008-revision-refinamiento-conjuntos.md -->
 
-- [ ] docs/tasks/157-revision-refinamiento-gestores.md — Revisión y refinamiento del conjunto gestores
+- [~] docs/tasks/157-revision-refinamiento-gestores.md — Revisión y refinamiento del conjunto gestores
 - [ ] docs/tasks/158-revision-refinamiento-commit.md — Revisión y refinamiento del conjunto commit
 - [ ] docs/tasks/159-revision-refinamiento-evidencia.md — Revisión y refinamiento del conjunto evidencia
 - [ ] docs/tasks/160-revision-refinamiento-redaccion.md — Revisión y refinamiento del conjunto redaccion

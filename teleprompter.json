@@ -9,9 +9,6 @@
   "collection": true,
   "packages": [
     {
-      "path": "packages/gestores"
-    },
-    {
       "path": "packages/commit"
     },
     {

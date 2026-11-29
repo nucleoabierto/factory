@@ -15,6 +15,10 @@
     {
       "source": "skills/mantener-changelog/",
       "target": ".agents/skills/mantener-changelog/"
+    },
+    {
+      "source": "skills/operar-changelog/",
+      "target": ".agents/skills/operar-changelog/"
     }
   ],
   "requires": {
@@ -25,12 +29,7 @@
       }
     ]
   },
-  "dependencies": [
-    {
-      "package": "gestores",
-      "version": ">=0.8.0 <1.0.0"
-    }
-  ],
+  "dependencies": [],
   "personalization": "PERSONALIZE.md",
   "metadata": {
     "idioma": "es"

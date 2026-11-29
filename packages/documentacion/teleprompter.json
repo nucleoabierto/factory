@@ -9,20 +9,20 @@
   },
   "install": [
     {
-      "source": "skills/documentar-dominio/",
-      "target": ".agents/skills/documentar-dominio/"
-    },
-    {
-      "source": "skills/documentar-producto/",
-      "target": ".agents/skills/documentar-producto/"
-    },
-    {
-      "source": "skills/documentar-guia-estilo/",
-      "target": ".agents/skills/documentar-guia-estilo/"
+      "source": "skills/actualizar-artefactos/",
+      "target": ".agents/skills/actualizar-artefactos/"
     },
     {
       "source": "skills/aplicar-guia-estilo/",
       "target": ".agents/skills/aplicar-guia-estilo/"
+    },
+    {
+      "source": "skills/consultar-artefactos/",
+      "target": ".agents/skills/consultar-artefactos/"
+    },
+    {
+      "source": "skills/consultar-lecciones/",
+      "target": ".agents/skills/consultar-lecciones/"
     },
     {
       "source": "skills/decisiones-diseno/",
@@ -31,6 +31,22 @@
     {
       "source": "skills/destilar-lecciones/",
       "target": ".agents/skills/destilar-lecciones/"
+    },
+    {
+      "source": "skills/documentar-dominio/",
+      "target": ".agents/skills/documentar-dominio/"
+    },
+    {
+      "source": "skills/documentar-guia-estilo/",
+      "target": ".agents/skills/documentar-guia-estilo/"
+    },
+    {
+      "source": "skills/documentar-producto/",
+      "target": ".agents/skills/documentar-producto/"
+    },
+    {
+      "source": "skills/operar-experiencias/",
+      "target": ".agents/skills/operar-experiencias/"
     }
   ],
   "requires": {
@@ -41,12 +57,7 @@
       }
     ]
   },
-  "dependencies": [
-    {
-      "package": "gestores",
-      "version": ">=0.8.0 <1.0.0"
-    }
-  ],
+  "dependencies": [],
   "personalization": "PERSONALIZE.md",
   "metadata": {
     "idioma": "es"

@@ -4,9 +4,21 @@ Versionado instala en `.agents/skills/` las piezas del ciclo de liberaciones —
 
 ## Dónde vive cada literal personalizable
 
-Cuando el proyecto destino usa una convención distinta del valor por defecto, el instalador edita el literal en cada archivo que lo contiene. Los literales ajenos a un artefacto viven embebidos en el `SKILL.md` —o `references/`— de cada pieza que los usa; los literales de un artefacto viven en su documento de reglas, instalado por el conjunto `gestores`. Los literales de este conjunto:
+Cuando el proyecto destino usa una convención distinta del valor por defecto, el instalador edita el literal en cada archivo que lo contiene. Los literales ajenos a un artefacto viven embebidos en el `SKILL.md` —o `references/`— de cada pieza que los usa; los literales de un artefacto viven en su documento de reglas, que viaja dentro de la pieza gestora que lo opera —este conjunto transporta las piezas gestoras que sus piezas consumen—. Los literales de este conjunto:
 
 - La política de versionado del changelog (categorías, cuándo liberar): `mantener-changelog` y `liberar-version`.
+
+## Artefactos que operan las piezas gestoras de este conjunto
+
+Las piezas no llevan consigo los artefactos de estado: los crean y los mantienen en el repositorio destino. La estructura mínima que asumen, para que el agente instalador la prepare o verifique:
+
+- `CHANGELOG.md` — changelog del proyecto en formato Keep a Changelog, con la sección `## [Unreleased]` para los cambios no liberados; lo opera `operar-changelog`, pieza de este conjunto.
+
+## Los documentos de reglas de los artefactos
+
+Cada tipo de artefacto tiene un único documento de reglas que declara su ubicación y todos sus literales —formato, marcas, etiquetas, secciones y operaciones—. El que opera la pieza gestora de este conjunto:
+
+- El changelog —`CHANGELOG.md`, `## [Unreleased]`, las categorías y la promoción—: `.agents/skills/operar-changelog/references/changelog.md`.
 
 ## Personalización al instalar
 
