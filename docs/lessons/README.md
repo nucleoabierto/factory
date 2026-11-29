@@ -50,3 +50,7 @@
 - higiene-de-ramas.md
   - Disparadores: rama, branch, git push, main, pull request, commit en main, registro de tareas, nueva rama, diff del PR
   - Resumen: Tras commitear en la rama principal, push antes de ramificar: la rama de la tarea contiene solo el trabajo de su tarea.
+
+- verificacion-bidireccional.md
+  - Disparadores: verificación, auditoría, grafo de dependencias, modelo declarado, conformidad, cobertura, comparar modelo con realidad, invariante, barrido estático
+  - Resumen: La verificación de un modelo declarado audita en las dos direcciones —conformidad de lo existente y suficiencia del modelo—; una sola dirección produce confianza falsa.
