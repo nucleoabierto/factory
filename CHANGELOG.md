@@ -9,7 +9,7 @@ y el proyecto se adhiere a [Versionado Semántico](https://semver.org/spec/v2.0.
 
 ### Added
 
-- La colección se divide en once conjuntos instalables por separado con `--package` —`gestores`, `commit`, `evidencia`, `redaccion`, `direccion`, `documentacion`, `versionado`, `flujo-ideas`, `ciclo-revision`, `ciclo-tareas` y `completo`, que preserva la adopción completa en un gesto por composición pura—. Cada conjunto declara sus dependencias y el instalador las resuelve transitivamente; cada conjunto con literales personalizables trae su propia guía de personalización.
+- La colección se divide en once conjuntos instalables por separado con `--package` —`gestores`, `commit`, `evidencia`, `redaccion`, `direccion`, `documentacion`, `versionado`, `flujo-ideas`, `ciclo-revision`, `ciclo-tareas` y `completo`, que preserva la adopción completa en un gesto por composición pura—. Cada conjunto declara sus dependencias y el instalador las resuelve transitivamente; cada conjunto con literales personalizables trae su propia guía de personalización. Las piezas operan en su frontera: lo que necesitan de otros conjuntos llega por dependencia declarada —sin referencias rotas en instalaciones parciales— y las capacidades opcionales ausentes degradan con gracia documentada en la propia pieza.
 
 ### Changed
 

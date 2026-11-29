@@ -2,7 +2,7 @@
 
 ## Estado
 
-[x] Planificada | [ ] Completada
+[x] Planificada | [x] Completada
 
 ## Objetivo
 
@@ -15,10 +15,10 @@ La colección se ofrece como índice de conjuntos declarados —cada uno instala
 
 ## Piezas
 
-- [ ] docs/tasks/153-modelo-fronteras-conjuntos.md — Modelo de fronteras de los conjuntos
-- [ ] docs/tasks/154-politica-versionado-conjuntos.md — Política de versionado de los conjuntos
-- [ ] docs/tasks/155-repositorio-como-coleccion.md — Repositorio como colección de paquetes
-- [ ] docs/tasks/156-resolucion-necesidades-frontera.md — Resolución de necesidades de las piezas en frontera
+- [x] docs/tasks/153-modelo-fronteras-conjuntos.md — Modelo de fronteras de los conjuntos
+- [x] docs/tasks/154-politica-versionado-conjuntos.md — Política de versionado de los conjuntos
+- [x] docs/tasks/155-repositorio-como-coleccion.md — Repositorio como colección de paquetes
+- [x] docs/tasks/156-resolucion-necesidades-frontera.md — Resolución de necesidades de las piezas en frontera
 
 ## Plan técnico
 
