@@ -2,7 +2,7 @@
 
 ## Estado
 
-[~] En progreso
+[r] En revisión
 
 ## Tipo
 
@@ -83,6 +83,6 @@ Aprobado por el usuario. Distribución por consumo real con copias independiente
 
 ## Revisión
 
-- Subagente: [fecha] — [Aprueba | Solicita cambios]
+- Subagente: 2026-11-28 — Solicita cambios, aplicados y verificados en la misma ronda; aprueba sin reservas tras la última corrección
 - Usuario (ejecución): [fecha] — [Aprueba | Solicita cambios]
 - Usuario (cierre): [fecha] — [Aprueba | Solicita cambios]
