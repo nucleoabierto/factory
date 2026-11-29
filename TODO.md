@@ -10,7 +10,22 @@
      la sección ## General, que precede a los hitos.
      El índice solo contiene trabajo activo (D017): los hitos completados
      se eliminan; la limpieza se revisa al superar las 100 líneas.
-     Al final del archivo, la sección ## Propuestas en revisión lista las
+     Al final del archivo, la sección ## Hito 4: Revisión y refinamiento de los conjuntos
+<!-- épica: docs/epics/008-revision-refinamiento-conjuntos.md -->
+
+- [ ] docs/tasks/157-revision-refinamiento-gestores.md — Revisión y refinamiento del conjunto gestores
+- [ ] docs/tasks/158-revision-refinamiento-commit.md — Revisión y refinamiento del conjunto commit
+- [ ] docs/tasks/159-revision-refinamiento-evidencia.md — Revisión y refinamiento del conjunto evidencia
+- [ ] docs/tasks/160-revision-refinamiento-redaccion.md — Revisión y refinamiento del conjunto redaccion
+- [ ] docs/tasks/161-revision-refinamiento-direccion.md — Revisión y refinamiento del conjunto direccion
+- [ ] docs/tasks/162-revision-refinamiento-documentacion.md — Revisión y refinamiento del conjunto documentacion
+- [ ] docs/tasks/163-revision-refinamiento-versionado.md — Revisión y refinamiento del conjunto versionado
+- [ ] docs/tasks/164-revision-refinamiento-flujo-ideas.md — Revisión y refinamiento del conjunto flujo-ideas
+- [ ] docs/tasks/165-revision-refinamiento-ciclo-revision.md — Revisión y refinamiento del conjunto ciclo-revision
+- [ ] docs/tasks/166-revision-refinamiento-ciclo-tareas.md — Revisión y refinamiento del conjunto ciclo-tareas
+
+
+## Propuestas en revisión lista las
      propuestas del flujo de idea a tarea con el marcador [p].
 -->
 

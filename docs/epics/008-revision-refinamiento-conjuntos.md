@@ -1,0 +1,43 @@
+# Revisión y refinamiento de los conjuntos
+
+## Estado
+
+[x] Planificada | [ ] Completada
+
+## Objetivo
+
+Cada conjunto de la colección revisado como dominio —fronteras, lenguaje ubicuo, invariantes— y refinado en el contenido de sus piezas, de modo que la calidad de las instrucciones esté a la altura de la corrección estructural que la épica 007 garantizó.
+
+## Alcance
+
+- **Dentro:** la evaluación arquitectónica de cada conjunto con su informe persistido; el refinamiento de claridad, coherencia interna, casos límite y formato de las piezas; la resolución de las necesidades de frontera que el refinamiento revele, por la vía de la 156.
+- **Fuera:** rediseño de piezas más allá del refinamiento; piezas nuevas; cambios de la división en conjuntos; el conjunto `completo`, que no tiene piezas propias; la liberación de la versión 0.8.0.
+
+## Piezas
+
+- [ ] docs/tasks/157-revision-refinamiento-gestores.md — Revisión y refinamiento del conjunto gestores
+- [ ] docs/tasks/158-revision-refinamiento-commit.md — Revisión y refinamiento del conjunto commit
+- [ ] docs/tasks/159-revision-refinamiento-evidencia.md — Revisión y refinamiento del conjunto evidencia
+- [ ] docs/tasks/160-revision-refinamiento-redaccion.md — Revisión y refinamiento del conjunto redaccion
+- [ ] docs/tasks/161-revision-refinamiento-direccion.md — Revisión y refinamiento del conjunto direccion
+- [ ] docs/tasks/162-revision-refinamiento-documentacion.md — Revisión y refinamiento del conjunto documentacion
+- [ ] docs/tasks/163-revision-refinamiento-versionado.md — Revisión y refinamiento del conjunto versionado
+- [ ] docs/tasks/164-revision-refinamiento-flujo-ideas.md — Revisión y refinamiento del conjunto flujo-ideas
+- [ ] docs/tasks/165-revision-refinamiento-ciclo-revision.md — Revisión y refinamiento del conjunto ciclo-revision
+- [ ] docs/tasks/166-revision-refinamiento-ciclo-tareas.md — Revisión y refinamiento del conjunto ciclo-tareas
+
+## Plan técnico
+
+La épica recorre los diez conjuntos de piezas con el mismo procedimiento: evaluación arquitectónica del conjunto como dominio —con la rúbrica de `revisar-arquitectura` adaptada a piezas—, informe persistido, revisión de contenido pieza a pieza contra las lecciones de contratos de skills y refinamiento en la fuente con las copias refrescadas.
+
+- **Orden:** gestores primero —su mecánica de artefactos y sus documentos de reglas son el contrato que las demás piezas consumen; refinarlos propaga a toda la colección—; después commit, evidencia y redaccion —los conjuntos pequeños, que calibran el procedimiento—; y al final los grandes. El orden es orientativo: las tareas son independientes y paralelizables.
+- **Dependencias:** ninguna entre tareas —cada conjunto se revisa en su propia frontera—.
+- **Decisiones transversales:** el refinamiento respeta la frontera —ninguna adaptación rompe las dependencias declaradas ni las degradaciones documentadas—; las copias instaladas se refrescan y commitean en cada tarea según la regla de `AGENTS.md`; los informes de arquitectura se persisten en el directorio de la convención y sus hallazgos no resueltos se derivan como tareas.
+
+## Criterio de cierre
+
+Cada conjunto de piezas tiene su informe de revisión arquitectónica persistido y sus piezas refinadas —instrucciones claras y coherentes, casos límite declarados, formato vigente—, con las copias instaladas en sincronía y la frontera intacta.
+
+## Revisión
+
+- Usuario: 2026-11-28 — Aprueba
