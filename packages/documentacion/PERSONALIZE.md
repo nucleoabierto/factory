@@ -31,7 +31,6 @@ Cada tipo de artefacto tiene un único documento de reglas que declara su ubicac
 - La épica —`docs/epics`, el estado acumulativo `Planificada`/`Completada`, la sección `Piezas`—: `.agents/skills/actualizar-artefactos/references/epica.md`.
 - La idea persistida —`docs/ideas`, las cabeceras `> **Procesada en:**` y `> **Requiere:**`—: `.agents/skills/actualizar-artefactos/references/idea.md`.
 - Los índices por disparadores —los `README.md` de `docs/decisions` y `docs/lessons` con sus campos `Disparadores`, `Resumen` y `Estado`—: `.agents/skills/consultar-artefactos/references/indice-disparadores.md`.
-
 - El registro de experiencias —`EXPERIENCIAS.md`, los campos `Id Tarea Esperado Obtenido Corrección` y `Estado` con `pendiente`/`consolidada`—: `.agents/skills/operar-experiencias/references/experiencias.md`.
 
 La serie numerada de un directorio —prefijo, ancho, cálculo del siguiente— la declara el documento del artefacto que la usa o el consumidor que conoce su convención; la regla general vive en línea en `.agents/skills/consultar-artefactos/SKILL.md`, junto a la operación `siguiente`.
