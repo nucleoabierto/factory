@@ -9,24 +9,36 @@
   },
   "install": [
     {
-      "source": "skills/gestionar-pr/",
-      "target": ".agents/skills/gestionar-pr/"
-    },
-    {
-      "source": "skills/revisar-pr/",
-      "target": ".agents/skills/revisar-pr/"
-    },
-    {
-      "source": "skills/comentar-pr/",
-      "target": ".agents/skills/comentar-pr/"
+      "source": "skills/actualizar-artefactos/",
+      "target": ".agents/skills/actualizar-artefactos/"
     },
     {
       "source": "skills/clasificar-comentarios/",
       "target": ".agents/skills/clasificar-comentarios/"
     },
     {
+      "source": "skills/comentar-pr/",
+      "target": ".agents/skills/comentar-pr/"
+    },
+    {
+      "source": "skills/consultar-artefactos/",
+      "target": ".agents/skills/consultar-artefactos/"
+    },
+    {
+      "source": "skills/consultar-lecciones/",
+      "target": ".agents/skills/consultar-lecciones/"
+    },
+    {
+      "source": "skills/gestionar-pr/",
+      "target": ".agents/skills/gestionar-pr/"
+    },
+    {
       "source": "skills/mejorar-pr/",
       "target": ".agents/skills/mejorar-pr/"
+    },
+    {
+      "source": "skills/revisar-pr/",
+      "target": ".agents/skills/revisar-pr/"
     }
   ],
   "requires": {
@@ -38,10 +50,6 @@
     ]
   },
   "dependencies": [
-    {
-      "package": "gestores",
-      "version": ">=0.8.0 <1.0.0"
-    },
     {
       "package": "commit",
       "version": ">=0.8.0 <1.0.0"

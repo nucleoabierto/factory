@@ -9,10 +9,6 @@
   },
   "dependencies": [
     {
-      "package": "gestores",
-      "version": ">=0.8.0 <1.0.0"
-    },
-    {
       "package": "commit",
       "version": ">=0.8.0 <1.0.0"
     },

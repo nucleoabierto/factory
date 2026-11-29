@@ -9,24 +9,24 @@
   },
   "install": [
     {
-      "source": "skills/ejecutar-tareas/",
-      "target": ".agents/skills/ejecutar-tareas/"
+      "source": "skills/actualizar-artefactos/",
+      "target": ".agents/skills/actualizar-artefactos/"
     },
     {
-      "source": "skills/planear-tarea/",
-      "target": ".agents/skills/planear-tarea/"
+      "source": "skills/cerrar-conjunto/",
+      "target": ".agents/skills/cerrar-conjunto/"
     },
     {
-      "source": "skills/recopilar-contexto/",
-      "target": ".agents/skills/recopilar-contexto/"
+      "source": "skills/consultar-artefactos/",
+      "target": ".agents/skills/consultar-artefactos/"
     },
     {
-      "source": "skills/evaluar-conectividad/",
-      "target": ".agents/skills/evaluar-conectividad/"
+      "source": "skills/consultar-decisiones/",
+      "target": ".agents/skills/consultar-decisiones/"
     },
     {
-      "source": "skills/planear-implementacion/",
-      "target": ".agents/skills/planear-implementacion/"
+      "source": "skills/consultar-lecciones/",
+      "target": ".agents/skills/consultar-lecciones/"
     },
     {
       "source": "skills/desarrollar-tarea/",
@@ -37,8 +37,28 @@
       "target": ".agents/skills/ejecutar-implementacion/"
     },
     {
-      "source": "skills/cerrar-conjunto/",
-      "target": ".agents/skills/cerrar-conjunto/"
+      "source": "skills/ejecutar-tareas/",
+      "target": ".agents/skills/ejecutar-tareas/"
+    },
+    {
+      "source": "skills/evaluar-conectividad/",
+      "target": ".agents/skills/evaluar-conectividad/"
+    },
+    {
+      "source": "skills/planear-implementacion/",
+      "target": ".agents/skills/planear-implementacion/"
+    },
+    {
+      "source": "skills/planear-tarea/",
+      "target": ".agents/skills/planear-tarea/"
+    },
+    {
+      "source": "skills/priorizar-lineas/",
+      "target": ".agents/skills/priorizar-lineas/"
+    },
+    {
+      "source": "skills/recopilar-contexto/",
+      "target": ".agents/skills/recopilar-contexto/"
     },
     {
       "source": "skills/revisar-implementacion/",
@@ -76,10 +96,6 @@
     },
     {
       "package": "flujo-ideas",
-      "version": ">=0.8.0 <1.0.0"
-    },
-    {
-      "package": "gestores",
       "version": ">=0.8.0 <1.0.0"
     },
     {

@@ -4,10 +4,10 @@ Commit instala en `.agents/skills/` la pieza que crea commits siguiendo las conv
 
 ## Dónde vive cada literal personalizable
 
-Cuando el proyecto destino usa una convención distinta del valor por defecto, el instalador edita el literal en cada archivo que lo contiene. Los literales viven embebidos en el `SKILL.md` —o `references/`— de cada pieza que los usa; este conjunto no depende de `gestores` y no instala documentos de reglas de artefactos. Los literales de este conjunto:
+Cuando el proyecto destino usa una convención distinta del valor por defecto, el instalador edita el literal en cada archivo que lo contiene. Los literales viven embebidos en el `SKILL.md` —o `references/`— de cada pieza que los usa; este conjunto no transporta piezas gestoras ni documentos de reglas de artefactos. Los literales de este conjunto:
 
 - Las convenciones de commit que `commit` debe seguir (mensaje, idioma, formato): `commit`.
-- `dir_tareas` (`docs/tasks`): `commit/references/convenciones.md` lo embebe en un ejemplo de referencia a una tarea dentro del mensaje. Es el literal del artefacto de tareas —cuyo documento de reglas instala el conjunto `gestores` cuando está presente—; se lista aquí porque la ocurrencia vive en una pieza de este conjunto.
+- `dir_tareas` (`docs/tasks`): `commit/references/convenciones.md` lo embebe en un ejemplo de referencia a una tarea dentro del mensaje. Es el literal del artefacto de tareas —cuyo documento de reglas lo instalan los conjuntos que transportan `actualizar-artefactos`—; se lista aquí porque la ocurrencia vive en una pieza de este conjunto.
 
 ## Personalización al instalar
 
