@@ -9,7 +9,7 @@ Cuando el proyecto destino usa una convención distinta del valor por defecto, e
 - `dir_dominios` (`docs/domains`): `documentar-dominio`.
 - `dir_docs_producto` (`product-docs`): `documentar-producto`.
 - `archivo_design` (`DESIGN.md`): `documentar-guia-estilo` y `aplicar-guia-estilo`.
-- `dir_decisiones` (`docs/decisions`): `decisiones-diseno`; el prefijo `D` de su serie vive en `decisiones-diseno`.
+- `dir_decisiones` (`docs/decisions`): `decisiones-diseno`; el prefijo `D` de su serie vive en `decisiones-diseno`; el índice por disparadores lo opera `consultar-artefactos` desde `references/indice-disparadores.md`.
 - `dir_lecciones` (`docs/lessons`): `destilar-lecciones`.
 - `dir_lecciones` (`docs/lessons`): `consultar-lecciones` y `destilar-lecciones`; el índice por disparadores lo opera `consultar-artefactos` desde `references/indice-disparadores.md`.
 
