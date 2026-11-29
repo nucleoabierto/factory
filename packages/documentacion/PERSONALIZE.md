@@ -10,8 +10,8 @@ Cuando el proyecto destino usa una convención distinta del valor por defecto, e
 - `dir_docs_producto` (`product-docs`): `documentar-producto`.
 - `archivo_design` (`DESIGN.md`): `documentar-guia-estilo` y `aplicar-guia-estilo`.
 - `dir_decisiones` (`docs/decisions`): `decisiones-diseno`; el prefijo `D` de su serie vive en `decisiones-diseno`; el índice por disparadores lo opera `consultar-artefactos` desde `references/indice-disparadores.md`.
-- `dir_lecciones` (`docs/lessons`): `destilar-lecciones`.
 - `dir_lecciones` (`docs/lessons`): `consultar-lecciones` y `destilar-lecciones`; el índice por disparadores lo opera `consultar-artefactos` desde `references/indice-disparadores.md`.
+- `dir_priorizaciones` (`docs/priorizaciones`): la mención operativa en `consultar-artefactos`.
 
 ## Artefactos que operan las piezas gestoras de este conjunto
 

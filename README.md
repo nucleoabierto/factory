@@ -136,7 +136,7 @@ De la tarea al pull request:
 ### Estructura del repositorio
 
 ```
-teleprompter.json   Índice de la colección: los once conjuntos instalables
+teleprompter.json   Índice de la colección: los diez conjuntos instalables
 packages/           Los conjuntos de la colección —cada uno con su manifiesto,
                     su PERSONALIZE.md y sus piezas bajo skills/ (SKILL.md + references/)
 docs/architecture-reviews/  Informes de revisión de arquitectura

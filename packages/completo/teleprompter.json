@@ -2,7 +2,7 @@
   "format": "teleprompter-package@1",
   "name": "completo",
   "version": "0.8.0",
-  "description": "Adopción completa de la colección factory en un solo gesto: composición pura de los diez conjuntos",
+  "description": "Adopción completa de la colección factory en un solo gesto: composición pura de los nueve conjuntos",
   "license": "MIT",
   "author": {
     "name": "Gildardo Adrian Maravilla Jacome"

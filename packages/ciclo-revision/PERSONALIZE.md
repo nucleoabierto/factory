@@ -9,6 +9,7 @@ Cuando el proyecto destino usa una convención distinta del valor por defecto, e
 - El directorio de informes de revisión de PR (`.git/factory/pr-reviews`, con sustitución del prefijo `.git/` por `git rev-parse --git-common-dir`; los skills lo declaran sin nombre de convención): `revisar-pr`, `comentar-pr`, `clasificar-comentarios`, `mejorar-pr` y `gestionar-pr`.
 - `rama_principal` (`main`): `gestionar-pr`.
 - `dir_lecciones` (`docs/lessons`): `consultar-lecciones`; el índice por disparadores lo opera `consultar-artefactos` desde `references/indice-disparadores.md`.
+- `dir_priorizaciones` (`docs/priorizaciones`): la mención operativa en `consultar-artefactos`.
 
 ## Artefactos que operan las piezas gestoras de este conjunto
 
