@@ -111,7 +111,7 @@ teleprompter install nucleoabierto/factory --package ciclo-tareas  # un conjunto
 | `ciclo-tareas` | `ejecutar-tareas`, `planear-tarea`, `recopilar-contexto`, `evaluar-conectividad`, `planear-implementacion`, `desarrollar-tarea`, `ejecutar-implementacion`, `cerrar-conjunto`, `revisar-implementacion` + mecánica de artefactos¹ | `direccion`, `documentacion`, `versionado`, `ciclo-revision`, `flujo-ideas`, `evidencia`, `commit` |
 | `completo` | — (composición pura) | los nueve conjuntos |
 
-¹ La mecánica de artefactos no es un conjunto propio: sus piezas —`actualizar-artefactos`, `consultar-artefactos` y las que cada consumidor necesita (`consultar-lecciones`, `consultar-decisiones`, `priorizar-lineas`…)— viajan como copias independientes dentro de los conjuntos que las consumen.
+¹ La mecánica de artefactos no es un conjunto propio: sus piezas —`actualizar-artefactos`, `consultar-artefactos` y las que cada consumidor necesita (`consultar-lecciones`, `consultar-decisiones`, `priorizar-lineas`…)— viajan integradas inline dentro de los conjuntos que las consumen.
 
 Las dependencias se resuelven solas: instalar `ciclo-tareas` trae también sus dependencias transitivas. Cada conjunto se instala en `.agents/skills/` del repositorio destino y trae su propia guía de personalización (`teleprompter guide`).
 

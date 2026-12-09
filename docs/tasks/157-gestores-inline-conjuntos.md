@@ -65,7 +65,7 @@ Conectada. Todo lo que la redistribución necesita existe: las piezas con su con
 
 ## Plan técnico
 
-Aprobado por el usuario. Distribución por consumo real con copias independientes: cada conjunto transporta vendored las piezas gestoras que sus piezas invocan —`consultar-artefactos` ×5, `actualizar-artefactos` ×3, `consultar-lecciones` ×3, `priorizar-lineas` ×3, `consultar-decisiones`/`operar-changelog`/`operar-experiencias` ×1—; las copias nacen idénticas pero cada conjunto posee la suya y la divergencia es legítima —el conflicto de instalación es el mecanismo de visibilidad—; las guías de personalización se rebanan por consumo; sin bump de versión —el tren 0.8.0 no se ha liberado—; la limitación de desinstalación parcial se registra en el dominio 007.
+Aprobado por el usuario. Distribución por consumo real con integración inline: cada conjunto transporta vendored las piezas gestoras que sus piezas invocan —`consultar-artefactos` ×5, `actualizar-artefactos` ×3, `consultar-lecciones` ×3, `priorizar-lineas` ×3, `consultar-decisiones`/`operar-changelog`/`operar-experiencias` ×1—; las copias nacen idénticas pero cada conjunto posee la suya y la divergencia es legítima —el conflicto de instalación es el mecanismo de visibilidad—; las guías de personalización se rebanan por consumo; sin bump de versión —el tren 0.8.0 no se ha liberado—; la limitación de desinstalación parcial se registra en el dominio 007.
 
 ## Suite de pruebas esperada
 
