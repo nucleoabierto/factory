@@ -14,7 +14,7 @@ Revisar el conjunto `commit` como dominio —fronteras, lenguaje ubicuo, invaria
 
 ## Dependencias
 
-- Ninguna
+- docs/tasks/157-gestores-inline-conjuntos.md — Integración inline de gestores: debe estar fusionada
 
 ## Entrada
 

@@ -14,7 +14,7 @@ Revisar el conjunto `evidencia` como dominio —fronteras, lenguaje ubicuo, inva
 
 ## Dependencias
 
-- Ninguna
+- docs/tasks/157-gestores-inline-conjuntos.md — Integración inline de gestores: debe estar fusionada
 
 ## Entrada
 

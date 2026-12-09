@@ -14,7 +14,7 @@ Revisar el conjunto `flujo-ideas` como dominio —fronteras, lenguaje ubicuo, in
 
 ## Dependencias
 
-- Ninguna
+- docs/tasks/157-gestores-inline-conjuntos.md — Integración inline de gestores: debe estar fusionada
 
 ## Entrada
 
