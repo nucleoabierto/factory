@@ -24,7 +24,7 @@ Instrucciones para que un agente ejecute las operaciones mecánicas del changelo
 
 - Para lecturas simples que el arnés resuelve directamente (`read`, `grep`, `git`): no se delegan.
 - Para acciones con juicio (decidir la notabilidad de un cambio, elegir la categoría, redactar la entrada, curar los no liberados, confirmar el número de versión): pertenecen al consumidor o al usuario.
-- Para operaciones sobre otros artefactos del sistema: el índice de tareas, los archivos de tarea, las ideas y las series corresponden a `consultar-artefactos` y `actualizar-artefactos`; el registro de experiencias, a `operar-experiencias`.
+- Para operaciones sobre otros artefactos del sistema: el índice de tareas, los archivos de tarea, las ideas y las series corresponden a `consultar-artefactos` y `actualizar-artefactos`; el registro de experiencias, a `operar-experiencias`. Si `consultar-artefactos`, `actualizar-artefactos` u `operar-experiencias` no están instaladas en el conjunto, la operación queda pendiente y se declara en la respuesta, sin improvisar el formato.
 
 ## Entrada
 

@@ -23,7 +23,7 @@ Instrucciones para que un agente recupere las lecciones aprendidas que aplican a
 
 ## Cuándo no usar
 
-- Para registrar o destilar correcciones del usuario en lecciones: eso corresponde a `destilar-lecciones`.
+- Para registrar o destilar correcciones del usuario en lecciones: eso corresponde a `destilar-lecciones`; si no está instalada en el conjunto, la corrección queda anotada en la respuesta para registrarla después.
 - Cuando el trabajo no toca el proyecto ni sus artefactos (por ejemplo, una pregunta conversacional).
 
 ## Entrada
