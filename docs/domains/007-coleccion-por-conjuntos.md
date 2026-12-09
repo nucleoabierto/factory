@@ -19,7 +19,7 @@ La colección de skills se ofrece hoy como una única unidad de 45 piezas: quien
     - Ancla: este documento
   - **Composición pura:** un conjunto sin piezas propias cuyas dependencias reúnen la colección entera; preserva la adopción completa en un solo gesto.
     - Ancla: este documento
-  - **Copia independiente:** una pieza gestora transportada por varios conjuntos —cada conjunto posee su copia y la divergencia entre copias es legítima; el conflicto de instalación es el mecanismo que la hace visible en destino—.
+  - **Pieza inline:** una pieza gestora integrada en varios conjuntos —cada conjunto posee su copia y la divergencia entre copias es legítima; el conflicto de instalación es el mecanismo que la hace visible en destino—.
     - Ancla: este documento
   - **Versión de conjunto:** la versión semver propia que el manifiesto de cada conjunto declara —autoridad sobre el VCS, como en todo paquete—.
     - Ancla: este documento; los manifiestos en `packages/<conjunto>/teleprompter.json`
@@ -66,7 +66,7 @@ La colección de skills se ofrece hoy como una única unidad de 45 piezas: quien
 - **Invariantes:**
   - Toda pieza tiene conjunto declarado y la pertenencia es verificable contra la regla de este documento —una pieza nueva declara su conjunto y sus dependencias al entrar a la colección—.
     - Ancla: este documento
-  - Toda necesidad obligatoria que cruza frontera queda resuelta como dependencia declarada o co-ubicación —la mecánica de artefactos se co-ubica como copia independiente—; el grafo entre conjuntos no tiene ciclos —el formato de empaquetado los aborta—.
+  - Toda necesidad obligatoria que cruza frontera queda resuelta como dependencia declarada o co-ubicación —la mecánica de artefactos se co-ubica como piezas inline—; el grafo entre conjuntos no tiene ciclos —el formato de empaquetado los aborta—.
     - Ancla: este documento
   - Toda necesidad deseable no resuelta tiene degradación elegante documentada en la propia pieza —la pieza funciona con solo sus dependencias instaladas—.
     - Ancla: este documento
