@@ -33,7 +33,7 @@ Mantener la documentación del proyecto sincronizada con su estado real —domin
   - La configuración del SSG vive fuera del directorio de documentos (`mkdocs.yml` con solo `site_name` y `docs_dir`).
 - **Operaciones:**
   - Mantener dominios: `.agents/skills/documentar-dominio/SKILL.md`; producto: `.agents/skills/documentar-producto/SKILL.md`; guía de estilo: `.agents/skills/documentar-guia-estilo/SKILL.md` y `.agents/skills/aplicar-guia-estilo/SKILL.md`.
-  - Registrar y consultar decisiones: `.agents/skills/decisiones-diseno/SKILL.md` y `.agents/skills/consultar-decisiones/SKILL.md`.
+  - Registrar y consultar decisiones: `.agents/skills/decisiones-diseno/SKILL.md` y `.agents/skills/recopilar-contexto/references/consultar-decisiones.md`.
   - Investigar: `.agents/skills/investigar/SKILL.md` (produce `docs/research/`).
   - Revisión profunda bajo demanda: `.agents/skills/revisar-arquitectura/SKILL.md` (produce `docs/architecture-reviews/`).
 

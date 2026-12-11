@@ -13,7 +13,7 @@
      Al final del archivo, la sección ## Hito 4: Revisión y refinamiento de los conjuntos
 <!-- épica: docs/epics/008-revision-refinamiento-conjuntos.md -->
 
-- [r] docs/tasks/157-gestores-inline-conjuntos.md — Integración inline de gestores en los conjuntos consumidores
+- [r] docs/tasks/157-gestores-inline-conjuntos.md — Fusión de las piezas de artefactos en los consumidores
 - [ ] docs/tasks/158-revision-refinamiento-commit.md — Revisión y refinamiento del conjunto commit
 - [ ] docs/tasks/159-revision-refinamiento-evidencia.md — Revisión y refinamiento del conjunto evidencia
 - [ ] docs/tasks/160-revision-refinamiento-redaccion.md — Revisión y refinamiento del conjunto redaccion

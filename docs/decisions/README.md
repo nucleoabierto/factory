@@ -172,4 +172,8 @@
 - D040-piezas-inline-en-conjuntos.md
   - Disparadores: gestores, piezas inline, integración inline, conjunto gestores, copias de piezas, arista transitiva, dependencias entre conjuntos, degradación de referencias, conflicto de instalación, divergencia de copias
   - Resumen: El conjunto gestores deja de ser instalable: cada pieza de la mecánica de artefactos se integra inline en cada conjunto consumidor como copia que el conjunto posee —sin copia canónica—; la divergencia emerge como conflicto al instalar y las referencias a piezas no instaladas se degradan en el texto de la propia pieza.
+  - Estado: Superada por D041
+- D041-piezas-fusionadas-en-references.md
+  - Disparadores: piezas de artefactos, fusión, references, consumidor, piezas independientes, copias de carpeta, gestores, consultar-artefactos, actualizar-artefactos, drift entre copias, duplicación de reglas
+  - Resumen: Las siete piezas de artefactos dejan de ser skills independientes: sus reglas se fusionan en `references/` de cada pieza que las usa, sin duplicar carpetas de skill; cada consumidor lleva su copia, la sincronía entre copias la mantiene el instalador y el coste es duplicación de reglas, no de piezas.
   - Estado: Aceptada

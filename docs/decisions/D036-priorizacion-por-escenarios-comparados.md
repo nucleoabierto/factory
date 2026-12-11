@@ -21,4 +21,4 @@ La capacidad separada del consumidor responde a la guía de la épica: la misma 
 - `docs/tasks/142-capacidad-escenarios-priorizacion.md` — tarea que consolida la decisión.
 - `docs/epics/005-priorizacion-declarada.md` — épica que la enmarca.
 - `docs/research/2026-10-metodos-priorizacion-lineas.md` — la investigación que fundamenta el modelo.
-- `.agents/skills/priorizar-lineas/SKILL.md` — el skill que la materializa.
+- `.agents/skills/planificar-roadmap/references/priorizar-lineas.md` — la regla que la materializa (fusionada en `planificar-roadmap` tras D041).

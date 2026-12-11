@@ -44,5 +44,5 @@ origen, referencia a las hermanas por su slug.]
 - El tipo y el tamaño de la cabecera son orientativos, no una clasificación cerrada: cualquier descripción honesta de la naturaleza y magnitud de la idea es válida.
 - «Problema» y «Qué desbloquea» son las secciones que `descubrir-problema` consume como punto de partida: deben bastar para arrancar el diálogo sin rehacer la exploración. «Qué desbloquea» equivale a la «Oportunidad» del formato de salida de `descubrir-problema`: qué hace posible y qué mejora aporta.
 - «Requiere» declara el slug de la idea prerrequisito —la que debe procesarse antes—; es lo que `idea-a-tarea` consulta para decidir el orden de procesamiento. Sin dependencia, la línea se omite.
-- Cuando una idea fue procesada por el flujo, `idea-a-tarea` la marca como consumida delegando en `actualizar-artefactos`, que añade a la cabecera la marca de procesada con la referencia de la propuesta; el autor no la escribe.
+- Cuando una idea fue procesada por el flujo, `idea-a-tarea` la marca como consumida delegando en `actualizar-artefactos` (`references/actualizar-artefactos.md`), que añade a la cabecera la marca de procesada con la referencia de la propuesta; el autor no la escribe.
 - La numeración es una serie propia del directorio de ideas del proyecto evaluado.

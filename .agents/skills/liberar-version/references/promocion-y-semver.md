@@ -1,6 +1,6 @@
 # Promoción de versiones y correspondencia semver
 
-Material de referencia del skill `liberar-version`: la lista de curación previa a la promoción y la correspondencia entre categorías de entrada y bump de versión. La materialización en el changelog —sección nueva, no liberados vacíos, enlaces comparativos, marcado de retiradas— es mecánica delegada en `operar-changelog`; esta referencia sostiene el juicio de la curación y la propuesta.
+Material de referencia del skill `liberar-version`: la lista de curación previa a la promoción y la correspondencia entre categorías de entrada y bump de versión. La materialización en el changelog —sección nueva, no liberados vacíos, enlaces comparativos, marcado de retiradas— es mecánica delegada en `operar-changelog` (`references/operar-changelog.md`); esta referencia sostiene el juicio de la curación y la propuesta.
 
 ## Curación previa a la promoción
 
@@ -34,4 +34,4 @@ Reglas de aplicación:
 
 ## Materialización delegada
 
-La mecánica de escribir la promoción —la nueva sección de versión con su fecha, los no liberados vacíos encima, los enlaces comparativos del pie y el marcado de retiradas— corre a cargo de `operar-changelog`, cuyo catálogo declara las operaciones `promover` e `yank` con sus casos borde: primera versión sin versión anterior que comparar, archivo sin enlaces y no liberados vacíos.
+La mecánica de escribir la promoción —la nueva sección de versión con su fecha, los no liberados vacíos encima, los enlaces comparativos del pie y el marcado de retiradas— corre a cargo de `operar-changelog` (`references/operar-changelog.md`), cuyo catálogo declara las operaciones `promover` e `yank` con sus casos borde: primera versión sin versión anterior que comparar, archivo sin enlaces y no liberados vacíos.

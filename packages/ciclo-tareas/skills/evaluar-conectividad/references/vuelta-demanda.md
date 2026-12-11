@@ -4,7 +4,7 @@ La vía que tramita la brecha que el modelo de `clasificacion-brechas.md` clasif
 
 ## La idea derivada
 
-Cada brecha «capacidad ausente» produce un archivo de idea persistida —uno por brecha— escrito directamente siguiendo las reglas de `.agents/skills/actualizar-artefactos/references/idea.md` —no hay operación de alta en el catálogo: la creación es escritura con juicio del consumidor, como en `lluvia-de-ideas`—:
+Cada brecha «capacidad ausente» produce un archivo de idea persistida —uno por brecha— escrito directamente siguiendo las reglas de `references/actualizar-artefactos/idea.md` —no hay operación de alta en el catálogo: la creación es escritura con juicio del consumidor, como en `lluvia-de-ideas`—:
 
 - **Cabecera:** `> **Fecha:**` y `> **Origen:** <referencia de la tarea> — <la pieza o brecha que la reveló>`. El «Origen» es la trazabilidad que sobrevive a la promoción: declara qué evaluación reveló la demanda.
 - **`## Problema`:** el enunciado heredado de la brecha —qué falta, en términos de la pieza, sin lenguaje de solución—.

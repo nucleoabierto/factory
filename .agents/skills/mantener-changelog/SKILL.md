@@ -30,7 +30,7 @@ Instrucciones para que un agente mantenga el changelog del proyecto evaluado. El
 ## Entrada
 
 - La ubicación de los cambios a registrar —árbol de trabajo sin commitear o rango de commits de la tarea—: el skill reconstruye el diff con git a partir de ella, no lo recibe ya materializado.
-- El changelog del proyecto evaluado, si ya existe; su ubicación la resuelve `operar-changelog` desde su documento de reglas.
+- El changelog del proyecto evaluado, si ya existe; su ubicación la resuelve `operar-changelog` (`references/operar-changelog.md`) desde su documento de reglas.
 - Los artefactos de agrupación del sistema de tareas del proyecto evaluado, cuando existen —épicas, propuestas, encabezados del índice de tareas—, para resolver la agregación.
 - `references/formato-y-agregacion.md`: la estructura del formato, los criterios de notabilidad y la política de agregación. Cargarlo al redactar y fusionar entradas.
 
@@ -50,10 +50,10 @@ Instrucciones para que un agente mantenga el changelog del proyecto evaluado. El
 ## Procedimiento
 
 1. **Evaluar la notabilidad.** Reconstruir el diff con git a partir de la ubicación indicada —`git status` y `git diff` en el árbol de trabajo, o el rango de commits por sus hashes— y decidir si el cambio tiene impacto observable para el consumidor —funcionalidad nueva, comportamiento cambiado, corrección, eliminación, deprecación o seguridad— según los criterios de la referencia. Si no aplica, emitir «sin entrada» y terminar sin modificar archivos.
-2. **Localizar el changelog.** Delegar en `operar-changelog` la localización del archivo; si no existe, se creará al anotar —inicializar solo cuando haya algo que registrar.
-3. **Resolver la agregación.** Determinar si el cambio pertenece a una agrupación —épica, propuesta o encabezado ligero— y consultar si esa agrupación ya tiene entrada en los no liberados con la operación `buscar` de `operar-changelog` —la referencia a su artefacto la identifica—: si la tiene, fusionar el cambio en ella reformulando la línea si la nueva contribución la amplía —reescritura directa de esa línea, sin mecánica de secciones—, o no escribir nada si ya está cubierta; si no la tiene y el conjunto es notable como unidad, crear la entrada de la agrupación; si el cambio no pertenece a ninguna agrupación —o su agrupación no es notable como unidad—, crear entrada propia. El enlace de la entrada apunta al artefacto de la agrupación cuando existe, no a cada tarea.
+2. **Localizar el changelog.** Delegar en `operar-changelog` (`references/operar-changelog.md`) la localización del archivo; si no existe, se creará al anotar —inicializar solo cuando haya algo que registrar.
+3. **Resolver la agregación.** Determinar si el cambio pertenece a una agrupación —épica, propuesta o encabezado ligero— y consultar si esa agrupación ya tiene entrada en los no liberados con la operación `buscar` de `operar-changelog` (`references/operar-changelog.md`) —la referencia a su artefacto la identifica—: si la tiene, fusionar el cambio en ella reformulando la línea si la nueva contribución la amplía —reescritura directa de esa línea, sin mecánica de secciones—, o no escribir nada si ya está cubierta; si no la tiene y el conjunto es notable como unidad, crear la entrada de la agrupación; si el cambio no pertenece a ninguna agrupación —o su agrupación no es notable como unidad—, crear entrada propia. El enlace de la entrada apunta al artefacto de la agrupación cuando existe, no a cada tarea.
 4. **Clasificar y redactar.** Asignar la categoría —`Added`, `Changed`, `Deprecated`, `Removed`, `Fixed` o `Security`— y prefijar con `**Breaking:**` en línea cuando el cambio sea incompatible con la interfaz pública que el proyecto declare. Redactar una línea autodescriptiva en el idioma del changelog, con la referencia al artefacto de origen entre paréntesis.
-5. **Escribir en los no liberados.** Delegar la operación `anotar` de `operar-changelog` con la categoría decidida y la entrada redactada, salvo que la fusión del paso 3 ya haya reescrito la línea existente. No tocar las secciones de versiones ya liberadas.
+5. **Escribir en los no liberados.** Delegar la operación `anotar` de `operar-changelog` (`references/operar-changelog.md`) con la categoría decidida y la entrada redactada, salvo que la fusión del paso 3 ya haya reescrito la línea existente. No tocar las secciones de versiones ya liberadas.
 6. **Informar del resultado:** «sin entrada», entrada registrada, entrada fusionada o changelog inicializado.
 
 ## Finalización
@@ -66,4 +66,4 @@ El skill ha terminado cuando se cumple una de las dos ramas:
 ## Referencias
 
 - `references/formato-y-agregacion.md` — Estructura Keep a Changelog, criterios de notabilidad, política de agregación y correspondencia con semver. Leer al redactar o fusionar entradas.
-- `operar-changelog` — Ejecuta las operaciones mecánicas delegadas: localizar el archivo, buscar en los no liberados y anotar la entrada.
+- `operar-changelog` (`references/operar-changelog.md`) — Ejecuta las operaciones mecánicas delegadas: localizar el archivo, buscar en los no liberados y anotar la entrada.

@@ -9,14 +9,6 @@
   },
   "install": [
     {
-      "source": "skills/actualizar-artefactos/",
-      "target": ".agents/skills/actualizar-artefactos/"
-    },
-    {
-      "source": "skills/consultar-artefactos/",
-      "target": ".agents/skills/consultar-artefactos/"
-    },
-    {
       "source": "skills/mantener-prd/",
       "target": ".agents/skills/mantener-prd/"
     },
@@ -31,10 +23,6 @@
     {
       "source": "skills/planificar/",
       "target": ".agents/skills/planificar/"
-    },
-    {
-      "source": "skills/priorizar-lineas/",
-      "target": ".agents/skills/priorizar-lineas/"
     },
     {
       "source": "skills/revisar-arquitectura/",

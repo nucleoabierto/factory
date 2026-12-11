@@ -9,14 +9,6 @@
   },
   "install": [
     {
-      "source": "skills/actualizar-artefactos/",
-      "target": ".agents/skills/actualizar-artefactos/"
-    },
-    {
-      "source": "skills/consultar-artefactos/",
-      "target": ".agents/skills/consultar-artefactos/"
-    },
-    {
       "source": "skills/crear-tareas/",
       "target": ".agents/skills/crear-tareas/"
     },
@@ -31,10 +23,6 @@
     {
       "source": "skills/lluvia-de-ideas/",
       "target": ".agents/skills/lluvia-de-ideas/"
-    },
-    {
-      "source": "skills/priorizar-lineas/",
-      "target": ".agents/skills/priorizar-lineas/"
     },
     {
       "source": "skills/proponer-forma-solucion/",

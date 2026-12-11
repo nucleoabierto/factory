@@ -9,24 +9,8 @@
   },
   "install": [
     {
-      "source": "skills/actualizar-artefactos/",
-      "target": ".agents/skills/actualizar-artefactos/"
-    },
-    {
       "source": "skills/cerrar-conjunto/",
       "target": ".agents/skills/cerrar-conjunto/"
-    },
-    {
-      "source": "skills/consultar-artefactos/",
-      "target": ".agents/skills/consultar-artefactos/"
-    },
-    {
-      "source": "skills/consultar-decisiones/",
-      "target": ".agents/skills/consultar-decisiones/"
-    },
-    {
-      "source": "skills/consultar-lecciones/",
-      "target": ".agents/skills/consultar-lecciones/"
     },
     {
       "source": "skills/desarrollar-tarea/",
@@ -51,10 +35,6 @@
     {
       "source": "skills/planear-tarea/",
       "target": ".agents/skills/planear-tarea/"
-    },
-    {
-      "source": "skills/priorizar-lineas/",
-      "target": ".agents/skills/priorizar-lineas/"
     },
     {
       "source": "skills/recopilar-contexto/",

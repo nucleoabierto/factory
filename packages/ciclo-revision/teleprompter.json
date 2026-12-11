@@ -9,24 +9,12 @@
   },
   "install": [
     {
-      "source": "skills/actualizar-artefactos/",
-      "target": ".agents/skills/actualizar-artefactos/"
-    },
-    {
       "source": "skills/clasificar-comentarios/",
       "target": ".agents/skills/clasificar-comentarios/"
     },
     {
       "source": "skills/comentar-pr/",
       "target": ".agents/skills/comentar-pr/"
-    },
-    {
-      "source": "skills/consultar-artefactos/",
-      "target": ".agents/skills/consultar-artefactos/"
-    },
-    {
-      "source": "skills/consultar-lecciones/",
-      "target": ".agents/skills/consultar-lecciones/"
     },
     {
       "source": "skills/gestionar-pr/",

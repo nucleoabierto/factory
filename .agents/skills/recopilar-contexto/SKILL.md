@@ -25,14 +25,14 @@ Instrucciones para que un agente reúna el contexto que una tarea de desarrollo 
 ## Cuándo no usar
 
 - Para tareas que no modifican código (investigación, documentación, mantenimiento de proceso): su contexto lo recupera el ejecutor general al leer la tarea.
-- Para recuperar solo lecciones o solo decisiones: usar `consultar-lecciones` o `consultar-decisiones` directamente.
+- Para recuperar solo lecciones o solo decisiones: usar `consultar-lecciones` (`references/consultar-lecciones.md`) o `consultar-decisiones` (`references/consultar-decisiones.md`) directamente.
 - Para planear la implementación: eso corresponde a `planear-implementacion`, que consume el contexto recopilado aquí.
 
 ## Entrada
 
 - El archivo de la tarea, con su objetivo, entrada y resultado esperado.
 - El plan técnico de la épica que agrupa la tarea, si existe, y su PRD —los casos de uso y el comportamiento esperado declarados— si lo tiene.
-- Las capacidades de recuperación `consultar-lecciones` y `consultar-decisiones`.
+- Las capacidades de recuperación `consultar-lecciones` (`references/consultar-lecciones.md`) y `consultar-decisiones` (`references/consultar-decisiones.md`).
 - La documentación viva del proyecto evaluado: la de dominios para el modelo del dominio y la de producto para el comportamiento observable, si existen.
 
 ## Salida
@@ -45,7 +45,7 @@ Instrucciones para que un agente reúna el contexto que una tarea de desarrollo 
 2. **Un solo artefacto por tarea:** el contexto vive en el archivo de la tarea, no en documentos paralelos.
 3. **Las fuentes son guía, no corsé:** la lista —archivos similares, patrones, documentación de dominio, documentación de producto, el PRD del conjunto, lecciones y decisiones— es abierta y extensible; una fuente pertinente al trabajo que no figure se recopila igual. Si una fuente no aporta nada, se declara en lugar de forzar contenido.
 4. **Sin repetir lo indexado:** documentos, lecciones y decisiones se citan por su ruta, nombre o identificador con una frase de por qué aplican; su contenido completo vive en sus archivos.
-5. **Recolección idempotente:** si la tarea ya tiene la sección de contexto —su presencia se consulta con «las secciones de la tarea» de `consultar-artefactos`—, no se rehace desde cero; se revisa y se enriquece solo donde falte.
+5. **Recolección idempotente:** si la tarea ya tiene la sección de contexto —su presencia se consulta con «las secciones de la tarea» de `consultar-artefactos` (`references/consultar-artefactos.md`)—, no se rehace desde cero; se revisa y se enriquece solo donde falte.
 
 ## Procedimiento
 
@@ -53,8 +53,8 @@ Instrucciones para que un agente reúna el contexto que una tarea de desarrollo 
 2. **Localizar los archivos del subsistema:** los que la tarea tocará y los archivos hermanos o de funcionalidad similar que sirven de modelo.
 3. **Resumir los patrones vigentes** observados en esos archivos: estructura, convenciones y puntos de extensión que la tarea debe seguir.
 4. **Localizar la documentación aplicable** partiendo de los índices de cada directorio: los documentos de dominio —con su índice— que describen el dominio que la tarea toca, los de documentación de producto —funcionalidades, guías, referencia— que describen el comportamiento afectado y el PRD del conjunto de la tarea con los casos de uso `CU-N` que la tarea toca. Si el proyecto no tiene esos directorios o el conjunto no tiene PRD, la fuente correspondiente se declara sin aportación.
-5. **Recuperar lecciones y decisiones** invocando `consultar-lecciones` y `consultar-decisiones` con la descripción del trabajo —archivos a tocar, tipo de acción, palabras clave.
-6. **Escribir la sección de contexto** en el archivo de la tarea —cuando no existe, insertada antes de la de revisión delegando en `actualizar-artefactos` «insertar la sección `contexto` en la tarea»; cuando ya existe, enriquecida en su sitio—, con un bullet por fuente y sub-bullets para sus elementos:
+5. **Recuperar lecciones y decisiones** invocando `consultar-lecciones` (`references/consultar-lecciones.md`) y `consultar-decisiones` (`references/consultar-decisiones.md`) con la descripción del trabajo —archivos a tocar, tipo de acción, palabras clave.
+6. **Escribir la sección de contexto** en el archivo de la tarea —cuando no existe, insertada antes de la de revisión delegando en `actualizar-artefactos` (`references/actualizar-artefactos.md`) «insertar la sección `contexto` en la tarea»; cuando ya existe, enriquecida en su sitio—, con un bullet por fuente y sub-bullets para sus elementos:
    - `Archivos similares:` rutas de los archivos hermanos que sirven de modelo, con una frase de qué aportan.
    - `Patrones:` las convenciones vigentes que la implementación debe seguir.
    - `Dominio:` los documentos de dominio aplicables, citados por ruta, con el concepto, invariante o frontera que rige el cambio.

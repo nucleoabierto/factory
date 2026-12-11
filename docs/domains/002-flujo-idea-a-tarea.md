@@ -28,7 +28,7 @@ Transformar una idea suelta del usuario en un conjunto de tareas planificadas y 
     - Ancla: `.agents/skills/planificar-roadmap/SKILL.md` y `assets/roadmap.md`; `todo-app/ROADMAP.md` como instancia
     - Origen: `docs/decisions/D022-roadmap-como-nivel-de-direccion.md`, `docs/decisions/D027-roadmap-horizontes-now-next-later.md`, `docs/decisions/D036-priorizacion-por-escenarios-comparados.md`
   - **Escenario de priorización:** archivo `docs/priorizaciones/NNN-slug.md` producido por `priorizar-lineas`, con disparador, norte declarado, comparación de líneas, alternativas, decisión y límites; registro de cada revisita del orden; los disparadores —cierre de conjunto e incorporación de demanda— lo proponen sin bloquear su flujo, y su sección «Confirmaciones» acumula los mantenimientos del orden vigente.
-    - Ancla: `.agents/skills/priorizar-lineas/SKILL.md`
+    - Ancla: `.agents/skills/planificar-roadmap/references/priorizar-lineas.md`
     - Origen: `docs/decisions/D036-priorizacion-por-escenarios-comparados.md`
 - **Entidades / estado:**
   - Ciclo de vida de la propuesta: borradores → pendiente `[p]` → aprobada (se promociona y planifica) o descartada (se conserva).

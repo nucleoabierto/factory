@@ -62,7 +62,7 @@ Instrucciones para que un agente produzca el plan de una tarea de desarrollo ant
 ### 1. Entender el subsistema
 
 1. **Leer el archivo de la tarea** para fijar objetivo, alcance y criterios de calidad.
-2. **Leer el plan técnico de la épica**, si la tarea figura bajo un encabezado con épica enlazada en el índice —la consulta «las agrupaciones del índice con su épica» de `consultar-artefactos` resuelve los encabezados y sus enlaces— o referencia una épica; esa guía de arquitectura es el marco del plan.
+2. **Leer el plan técnico de la épica**, si la tarea figura bajo un encabezado con épica enlazada en el índice —la consulta «las agrupaciones del índice con su épica» de `consultar-artefactos` (`references/consultar-artefactos.md`) resuelve los encabezados y sus enlaces— o referencia una épica; esa guía de arquitectura es el marco del plan.
 3. **Apoyarse en la sección de contexto de la tarea:** lo ya recopilado por `recopilar-contexto` es el punto de partida. Completar la exploración solo donde el contexto tenga vacíos respecto a lo que el plan necesita —una pieza del subsistema no cubierta, un patrón dudoso—, sin repetir desde cero lo ya recopilado.
 4. **Resolver la incertidumbre activa con `prueba-concepto`:** si al entender el subsistema o al redactar las acciones el plan queda colgado de una hipótesis que el código puede responder —si una API soporta el caso, si un enfoque rinde, si dos piezas encajan como el plan supone—, invocar `prueba-concepto` con la hipótesis y la decisión que depende de su resultado, e incorporar la conclusión antes de redactar el plan: en el resumen del subsistema o en el `Contexto:` de la acción afectada. La evidencia teórica —mejores prácticas, comparación documental— corresponde a `investigar`.
 5. **Redactar el resumen del subsistema** en dos o tres frases: qué hace, qué patrón sigue y dónde encaja el cambio. Si la lectura revela un malentendido en la propia tarea, plantearlo al usuario antes de seguir.
@@ -87,7 +87,7 @@ Instrucciones para que un agente produzca el plan de una tarea de desarrollo ant
 
 ### 5. Materializar el plan
 
-15. **Agregar las dos secciones al archivo de la tarea** —«insertar la sección `plan` en la tarea» e «insertar la sección `suite` en la tarea», delegadas en `actualizar-artefactos`; cada una queda inmediatamente antes de la de revisión—: el plan técnico con el resumen del subsistema y la checklist de acciones con sus `Aporta:` y `Contexto:`, y la suite de pruebas esperada con las expectativas trazadas.
+15. **Agregar las dos secciones al archivo de la tarea** —«insertar la sección `plan` en la tarea» e «insertar la sección `suite` en la tarea», delegadas en `actualizar-artefactos` (`references/actualizar-artefactos.md`); cada una queda inmediatamente antes de la de revisión—: el plan técnico con el resumen del subsistema y la checklist de acciones con sus `Aporta:` y `Contexto:`, y la suite de pruebas esperada con las expectativas trazadas.
 16. **Informar al usuario** de que el plan quedó en el archivo de la tarea, listo para la fase de ejecución.
 
 ## Finalización

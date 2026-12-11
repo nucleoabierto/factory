@@ -1,4 +1,4 @@
-# Integración inline de gestores en los conjuntos consumidores
+# Fusión de las piezas de artefactos en los consumidores
 
 ## Estado
 
@@ -10,7 +10,7 @@ mantenimiento (refactoring)
 
 ## Objetivo
 
-Disolver el conjunto `gestores` como paquete independiente integrando su contenido inline dentro de los conjuntos que lo consumen —piezas de mecánica de artefactos y documentos de reglas—, de modo que cada conjunto viaje autocontenido sin la arista de dependencia más transitiva de la colección.
+Disolver el conjunto `gestores` como paquete independiente fusionando su contenido en `references/` de cada pieza consumidora (D041) —piezas de mecánica de artefactos y documentos de reglas—, de modo que cada conjunto viaje autocontenido sin la arista de dependencia más transitiva de la colección.
 
 ## Dependencias
 
@@ -25,7 +25,7 @@ Disolver el conjunto `gestores` como paquete independiente integrando su conteni
 
 ## Resultado esperado
 
-- El conjunto `gestores` eliminado como paquete: sus piezas y documentos de reglas integrados inline en los conjuntos consumidores según el criterio decidido, con las aristas de dependencia correspondientes retiradas de los manifiestos.
+- El conjunto `gestores` eliminado como paquete: sus piezas y documentos de reglas fusionados en `references/` de los consumidores según el criterio decidido, con las aristas de dependencia correspondientes retiradas de los manifiestos.
 - El dominio 007 actualizado con la nueva división y la decisión registrada.
 - Las copias instaladas refrescadas y commiteadas según la regla de `AGENTS.md`.
 
@@ -65,20 +65,21 @@ Conectada. Todo lo que la redistribución necesita existe: las piezas con su con
 
 ## Plan técnico
 
-Aprobado por el usuario. Distribución por consumo real con integración inline: cada conjunto transporta vendored las piezas gestoras que sus piezas invocan —`consultar-artefactos` ×5, `actualizar-artefactos` ×3, `consultar-lecciones` ×3, `priorizar-lineas` ×3, `consultar-decisiones`/`operar-changelog`/`operar-experiencias` ×1—; las copias nacen idénticas pero cada conjunto posee la suya y la divergencia es legítima —el conflicto de instalación es el mecanismo de visibilidad—; las guías de personalización se rebanan por consumo; sin bump de versión —el tren 0.8.0 no se ha liberado—; la limitación de desinstalación parcial se registra en el dominio 007.
+Aprobado por el usuario. Distribución por consumo real, fusionada en `references/` de cada pieza consumidora (D041): cada conjunto transporta vendored las piezas gestoras que sus piezas invocan —`consultar-artefactos` ×5, `actualizar-artefactos` ×3, `consultar-lecciones` ×3, `priorizar-lineas` ×3, `consultar-decisiones`/`operar-changelog`/`operar-experiencias` ×1—; las copias nacen idénticas pero cada conjunto posee la suya y la divergencia es legítima —el conflicto de instalación es el mecanismo de visibilidad—; las guías de personalización se rebanan por consumo; sin bump de versión —el tren 0.8.0 no se ha liberado—; la limitación de desinstalación parcial se registra en el dominio 007.
 
 ## Suite de pruebas esperada
 
 - Ningún manifiesto declara `gestores` y `packages/gestores/` no existe; el grafo resuelve sin ciclos (Z)
 - Cada conjunto consumidor contiene exactamente las piezas gestoras de su distribución (O)
 - Instalado cada conjunto solo en destino limpio, el árbol contiene todas las piezas gestoras que sus skills invocan (O)
-- Instalado `completo` en destino limpio, el árbol de las 45 piezas es byte-idéntico al de antes de la redistribución (I)
+- Instalado `completo` en destino limpio, el árbol tiene 38 piezas —las siete de artefactos ya no son piezas— y cada consumidor lleva en `references/` las reglas fusionadas que usa (I)
 - La unión de las guías cubre los artefactos, directorios y literales de la guía de gestores, y cada guía declara los literales de las piezas que transporta (E)
 - El árbol `.agents/skills/` del propio repo no cambia tras la reinstalación (regresión)
 - Las referencias cruzadas a `references/` de piezas gestoras resuelven en cada instalación (regresión)
 
 ## Desviaciones del plan
 
+- Las siete piezas de artefactos no se transportan como carpetas de skill dentro de cada conjunto, como aprobó el plan. Se fusionan en `references/` de cada pieza consumidora (D041), que supera la distribución por copias de carpeta.
 - La distribución por consumo se corrigió con el cierre transitivo a nivel de pieza: `consultar-artefactos` lee los documentos de reglas de `actualizar-artefactos` por ruta relativa —D035: el hogar del documento es la pieza dueña de la escritura—, así que ambas viajan juntas siempre; `ciclo-revision` y `documentacion` reciben `actualizar-artefactos` además de lo distribuido. `consultar-lecciones` y `consultar-decisiones` invocan a `consultar-artefactos` —cierre ya cubierto—. El resto de menciones cruzadas entre piezas gestoras son informativas.
 
 ## Revisión

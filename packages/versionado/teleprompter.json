@@ -15,10 +15,6 @@
     {
       "source": "skills/mantener-changelog/",
       "target": ".agents/skills/mantener-changelog/"
-    },
-    {
-      "source": "skills/operar-changelog/",
-      "target": ".agents/skills/operar-changelog/"
     }
   ],
   "requires": {

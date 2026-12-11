@@ -9,20 +9,8 @@
   },
   "install": [
     {
-      "source": "skills/actualizar-artefactos/",
-      "target": ".agents/skills/actualizar-artefactos/"
-    },
-    {
       "source": "skills/aplicar-guia-estilo/",
       "target": ".agents/skills/aplicar-guia-estilo/"
-    },
-    {
-      "source": "skills/consultar-artefactos/",
-      "target": ".agents/skills/consultar-artefactos/"
-    },
-    {
-      "source": "skills/consultar-lecciones/",
-      "target": ".agents/skills/consultar-lecciones/"
     },
     {
       "source": "skills/decisiones-diseno/",
@@ -43,10 +31,6 @@
     {
       "source": "skills/documentar-producto/",
       "target": ".agents/skills/documentar-producto/"
-    },
-    {
-      "source": "skills/operar-experiencias/",
-      "target": ".agents/skills/operar-experiencias/"
     }
   ],
   "requires": {

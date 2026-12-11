@@ -50,7 +50,7 @@ Instrucciones para que un agente cree la propuesta en su directorio de la serie 
 
 ### 1. Crear la propuesta
 
-1. **Determinar el siguiente número de propuesta** con la consulta «el siguiente número de la serie» de `consultar-artefactos` sobre el directorio de propuestas de la convención. Si el directorio no existe, crearlo y empezar por el primer número de la serie.
+1. **Determinar el siguiente número de propuesta** con la consulta «el siguiente número de la serie» de `consultar-artefactos` (`references/consultar-artefactos.md`) sobre el directorio de propuestas de la convención. Si el directorio no existe, crearlo y empezar por el primer número de la serie.
 2. **Crear el directorio de la propuesta** bajo el directorio de propuestas, nombrado con el número de la serie y un slug breve derivado del título.
 3. **Redactar el documento de la propuesta** siguiendo `assets/propuesta.md` —la plantilla reproduce los nombres convencionales configurables—: problema, oportunidad, forma de solución, solución, alternativas, fuera de alcance e investigaciones de apoyo («Ninguna» si aún no hay). Verificar que hay al menos dos alternativas documentadas. Dejar el estado en `borrador` y la sección de borradores vacía.
 
@@ -64,8 +64,8 @@ Instrucciones para que un agente cree la propuesta en su directorio de la serie 
 
 ### 3. Enviar a revisión
 
-9. **Cambiar el estado de la propuesta** a `pendiente-de-revision` con la acción «cambiar el estado de `<ref>` a `<estado>`» de `actualizar-artefactos`.
-10. **Dar de alta la propuesta en el índice** con la acción «dar de alta la propuesta `<dir>` «`<título>`» (`<n>` borradores)» de `actualizar-artefactos`, que la registra como en revisión y compone la línea con el formato configurado.
+9. **Cambiar el estado de la propuesta** a `pendiente-de-revision` con la acción «cambiar el estado de `<ref>` a `<estado>`» de `actualizar-artefactos` (`references/actualizar-artefactos.md`).
+10. **Dar de alta la propuesta en el índice** con la acción «dar de alta la propuesta `<dir>` «`<título>`» (`<n>` borradores)» de `actualizar-artefactos` (`references/actualizar-artefactos.md`), que la registra como en revisión y compone la línea con el formato configurado.
 11. **Informar al usuario** de que la propuesta espera revisión y **detenerse**. La puerta humana asíncrona queda activa.
 
 ### Ciclo de vida posterior

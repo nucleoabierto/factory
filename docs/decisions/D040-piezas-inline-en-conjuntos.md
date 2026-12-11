@@ -2,7 +2,7 @@
 
 ## Estado
 
-Aceptada
+Superada por D041
 
 ## Contexto
 

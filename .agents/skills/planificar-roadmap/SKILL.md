@@ -18,7 +18,7 @@ description: >
 
 # Planificar roadmap
 
-Instrucciones para que un agente produzca el roadmap de un producto: el documento —ubicado según la convención `archivo_roadmap`, en la raíz del repositorio por defecto— que declara las líneas de trabajo abiertas organizadas en horizontes de confianza —Now (comprometido y en vuelo), Next (validado y próximo), Later (dirección sin compromiso) y No ahora (aparcado con su razón)—, con justificación de posición dentro de Now y Next. Es el nivel por encima de la épica: donde la épica da objetivo y guía a un conjunto, el roadmap decide qué conjunto —y qué trabajo suelto— va primero y por qué. El orden de las líneas comprometidas sale de escenarios de priorización comparados que el usuario decide —producidos por `priorizar-lineas` dentro del propio flujo—, no del orden de inserción.
+Instrucciones para que un agente produzca el roadmap de un producto: el documento —ubicado según la convención `archivo_roadmap`, en la raíz del repositorio por defecto— que declara las líneas de trabajo abiertas organizadas en horizontes de confianza —Now (comprometido y en vuelo), Next (validado y próximo), Later (dirección sin compromiso) y No ahora (aparcado con su razón)—, con justificación de posición dentro de Now y Next. Es el nivel por encima de la épica: donde la épica da objetivo y guía a un conjunto, el roadmap decide qué conjunto —y qué trabajo suelto— va primero y por qué. El orden de las líneas comprometidas sale de escenarios de priorización comparados que el usuario decide —producidos por `priorizar-lineas` (`references/priorizar-lineas.md`) dentro del propio flujo—, no del orden de inserción.
 
 ## Cuándo usar
 
@@ -37,20 +37,20 @@ Instrucciones para que un agente produzca el roadmap de un producto: el document
 ## Entrada
 
 - La visión o documento de dirección del producto, si existe, como ancla de la trazabilidad.
-- El inventario de líneas de trabajo abiertas del proyecto —épicas planificadas, hitos ligeros y tareas sueltas pendientes—, que `consultar-artefactos` produce sin que el consumidor nombre las ubicaciones.
+- El inventario de líneas de trabajo abiertas del proyecto —épicas planificadas, hitos ligeros y tareas sueltas pendientes—, que `consultar-artefactos` (`references/consultar-artefactos.md`) produce sin que el consumidor nombre las ubicaciones.
 - `assets/roadmap.md` como plantilla del documento.
 
 ## Salida
 
 - El documento de roadmap en la ubicación de la convención `archivo_roadmap`, con las líneas asignadas a su horizonte, la justificación de cada posición en Now y Next —junto a los atributos comparados y el escenario que decidió cada posición— y estado por línea en Now. Es un documento vivo único: se actualiza in situ y su historia la preserva git; no hay serie de roadmaps ni fechas comprometidas.
-- El escenario de priorización persistido que decidió el orden —o la revisita registrada sin orden nuevo cuando el usuario rechaza o pospone las alternativas—. Lo produce `priorizar-lineas`, invocado dentro del flujo.
+- El escenario de priorización persistido que decidió el orden —o la revisita registrada sin orden nuevo cuando el usuario rechaza o pospone las alternativas—. Lo produce `priorizar-lineas` (`references/priorizar-lineas.md`), invocado dentro del flujo.
 - El índice de tareas reflejando los horizontes comprometidos: las líneas de Now y Next aparecen en el índice reordenadas si divergían, sin tocar el estado de ninguna tarea. Later y No ahora viven solo en el roadmap, su hogar natural como documento de dirección; una propuesta en revisión del índice no es una línea del roadmap hasta que se aprueba y planifica.
 
 ## Principios rectores
 
 1. **El roadmap decide, el índice ejecuta:** el roadmap es la fuente de verdad de prioridad y dirección; el índice de tareas es la fuente de verdad de ejecución y estado. El índice refleja mecánicamente los horizontes comprometidos (Now y Next), igual que la agrupación por hitos lo es de la épica; Later y No ahora no tienen reflejo en el índice.
 2. **Horizontes de confianza, no fechas:** cada línea declara su nivel de compromiso —Now acotado (3-5 líneas) y con estado, Next próximo, Later dirección sin orden interno, No ahora aparcado con razón— porque la confianza comunica más honestidad que una secuencia única y da hogar a lo descartado sin perderlo.
-3. **Orden decidido por comparación, no por inserción:** el orden de Now y Next sale del escenario de priorización que `priorizar-lineas` produce dentro del flujo; cada línea declara los atributos comparados y el escenario que fijó su posición, y la justificación sigue dando la razón —impacto sobre otras líneas, dependencias, costo evitado— porque es lo que comunica los efectos cruzados y lo que permite revisar el orden cuando cambian las condiciones.
+3. **Orden decidido por comparación, no por inserción:** el orden de Now y Next sale del escenario de priorización que `priorizar-lineas` (`references/priorizar-lineas.md`) produce dentro del flujo; cada línea declara los atributos comparados y el escenario que fijó su posición, y la justificación sigue dando la razón —impacto sobre otras líneas, dependencias, costo evitado— porque es lo que comunica los efectos cruzados y lo que permite revisar el orden cuando cambian las condiciones.
 4. **Orden preferente, no bloqueo:** el roadmap posiciona líneas por conveniencia; si una línea no puede empezar sin otra, la dependencia se declara como bloqueo en el índice, no como posición en el roadmap.
 5. **Planear sobre líneas reales:** horizonte y orden se deciden leyendo las épicas y las tareas tal como están escritas —sus planes técnicos declaran las interacciones—, no sobre títulos abstractos.
 6. **Puerta humana:** el borrador del roadmap se presenta al usuario antes de crear el archivo; la dirección del producto no se considera decidida sin esa aprobación.
@@ -60,13 +60,13 @@ Instrucciones para que un agente produzca el roadmap de un producto: el document
 
 ### 1. Reunir las líneas
 
-1. **Inventariar las líneas de trabajo abiertas** delegando la consulta «las líneas de trabajo abiertas» en `consultar-artefactos`, que devuelve las épicas con su estado, las agrupaciones del índice —con o sin épica enlazada— y las tareas sueltas no completadas.
+1. **Inventariar las líneas de trabajo abiertas** delegando la consulta «las líneas de trabajo abiertas» en `consultar-artefactos` (`references/consultar-artefactos.md`), que devuelve las épicas con su estado, las agrupaciones del índice —con o sin épica enlazada— y las tareas sueltas no completadas.
 2. **Leer el contenido real de cada línea:** los planes técnicos de las épicas y los objetivos de las tareas sueltas, buscando las interacciones —qué línea cambia el costo de qué otra, qué formato o estructura asume una forma del sistema que otra línea todavía puede alterar.
 3. **Si hay una sola línea abierta**, informar de que no hay orden que decidir y terminar sin crear el documento.
 
 ### 2. Priorizar las líneas
 
-4. **Invocar `priorizar-lineas` con el disparador «planeación de dirección»:** la comparación es suya por entero —reúne las líneas, pide el norte al usuario, estima los atributos con confianza e incertidumbre, escala los puntos dudosos, presenta las planificaciones alternativas con sus implicaciones y persiste el escenario tras la elección—; el consumidor no replica ninguno de esos pasos.
+4. **Invocar `priorizar-lineas` (`references/priorizar-lineas.md`) con el disparador «planeación de dirección»:** la comparación es suya por entero —reúne las líneas, pide el norte al usuario, estima los atributos con confianza e incertidumbre, escala los puntos dudosos, presenta las planificaciones alternativas con sus implicaciones y persiste el escenario tras la elección—; el consumidor no replica ninguno de esos pasos.
 5. **Tomar el orden del escenario como la secuencia de las líneas comprometidas.** Con el orden elegido y confirmado para su aplicación, continuar; si el usuario rechazó o pospuso las alternativas, la secuencia vigente se conserva —la revisita quedó registrada en el escenario— y el borrador se redacta con ella; en un primer roadmap, sin orden previo que conservar, se redacta con la de recogida.
 
 ### 3. Redactar el borrador
@@ -82,8 +82,8 @@ Instrucciones para que un agente produzca el roadmap de un producto: el document
 
 ### 5. Materializar el roadmap
 
-11. **Crear o actualizar el documento de roadmap** en la ubicación de la convención `archivo_roadmap` (`ROADMAP.md` por defecto) siguiendo `assets/roadmap.md`, registrando la aprobación en su sección de revisión con la acción «registrar el veredicto» de `actualizar-artefactos`. El documento es vivo: una dirección nueva se escribe sobre la anterior, cuya historia queda en git.
-12. **Reflejar los horizontes comprometidos en el índice:** recolocar las agrupaciones y las tareas sueltas para que el orden del índice coincida con el declarado en Now y Next, componiendo la reordenación con la acción «recolocar» de `actualizar-artefactos`, que mueve bloques sin tocar el estado de ninguna tarea. Later y No ahora no aparecen en el índice. Si el índice ya coincide, no tocarlo.
+11. **Crear o actualizar el documento de roadmap** en la ubicación de la convención `archivo_roadmap` (`ROADMAP.md` por defecto) siguiendo `assets/roadmap.md`, registrando la aprobación en su sección de revisión con la acción «registrar el veredicto» de `actualizar-artefactos` (`references/actualizar-artefactos.md`). El documento es vivo: una dirección nueva se escribe sobre la anterior, cuya historia queda en git.
+12. **Reflejar los horizontes comprometidos en el índice:** recolocar las agrupaciones y las tareas sueltas para que el orden del índice coincida con el declarado en Now y Next, componiendo la reordenación con la acción «recolocar» de `actualizar-artefactos` (`references/actualizar-artefactos.md`), que mueve bloques sin tocar el estado de ninguna tarea. Later y No ahora no aparecen en el índice. Si el índice ya coincide, no tocarlo.
 13. **Informar al usuario** del roadmap producido y del orden reflejado en el índice.
 
 ## Finalización
@@ -97,4 +97,4 @@ El skill ha terminado cuando:
 ## Referencias
 
 - `assets/roadmap.md` — Plantilla del documento de roadmap. Leer antes de redactar el borrador.
-- `.agents/skills/priorizar-lineas/SKILL.md` — La comparación de líneas invocada en el paso de priorización.
+- `references/priorizar-lineas.md` — La comparación de líneas invocada en el paso de priorización.

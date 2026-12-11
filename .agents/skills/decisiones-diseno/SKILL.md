@@ -51,7 +51,7 @@ Instrucciones para que un agente registre una decisión de diseño siguiendo el 
 
 ## Procedimiento
 
-1. **Determinar el siguiente número disponible** delegando «el siguiente número de la serie de decisiones» en `consultar-artefactos` —el directorio es el de la convención (`docs/decisions` por defecto); el prefijo `D` y el ancho `3` son los de la convención por defecto—. Si el directorio no existe, crearlo y empezar en el primer número de la serie.
+1. **Determinar el siguiente número disponible** delegando «el siguiente número de la serie de decisiones» en `consultar-artefactos` (`references/consultar-artefactos.md`) —el directorio es el de la convención (`docs/decisions` por defecto); el prefijo `D` y el ancho `3` son los de la convención por defecto—. Si el directorio no existe, crearlo y empezar en el primer número de la serie.
 2. **Redactar el título.** Frase nominal breve que describe la decisión, no el problema. Por ejemplo: «`TODO.txt` como índice único de tareas», no «Cómo organizar las tareas».
 3. **Redactar el contexto.** Dos a cuatro frases que describan las fuerzas en juego: qué problema motivó la decisión, qué opciones estaban sobre la mesa, qué restricciones aplican. Sin justificar la decisión todavía.
 4. **Redactar la decisión.** Una a tres frases, en presente y en primera persona del plural, que digan qué se decidió de forma clara y concreta.

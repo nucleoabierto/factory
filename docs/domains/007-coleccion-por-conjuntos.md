@@ -19,14 +19,14 @@ La colección de skills se ofrece hoy como una única unidad de 45 piezas: quien
     - Ancla: este documento
   - **Composición pura:** un conjunto sin piezas propias cuyas dependencias reúnen la colección entera; preserva la adopción completa en un solo gesto.
     - Ancla: este documento
-  - **Pieza inline:** una pieza gestora integrada en varios conjuntos —cada conjunto posee su copia y la divergencia entre copias es legítima; el conflicto de instalación es el mecanismo que la hace visible en destino—.
+  - **Referencia fusionada:** la regla de una pieza de artefactos fusionada en `references/` de cada consumidor (D041) —cada consumidor posee su copia y la divergencia entre copias es legítima; el conflicto de instalación es el mecanismo que la hace visible en destino—.
     - Ancla: este documento
   - **Versión de conjunto:** la versión semver propia que el manifiesto de cada conjunto declara —autoridad sobre el VCS, como en todo paquete—.
     - Ancla: este documento; los manifiestos en `packages/<conjunto>/teleprompter.json`
   - **Tren de liberación:** el evento de liberación único del repositorio —un tag, el CHANGELOG y la puerta humana de siempre— que mueve las versiones de los conjuntos que cambiaron; las cadencias por conjunto quedan descartadas.
     - Ancla: este documento
 - **Entidades / estado — la división declarada:**
-  - La mecánica de artefactos no tiene conjunto propio: sus siete piezas —`actualizar-artefactos`, `consultar-artefactos`, `consultar-lecciones`, `consultar-decisiones`, `operar-changelog`, `operar-experiencias`, `priorizar-lineas`— viajan integradas inline dentro de los conjuntos que las consumen, y `actualizar-artefactos` y `consultar-artefactos` viajan siempre juntas porque la lectura de reglas de la segunda vive en `references/` de la primera. La distribución por consumo real: el par de artefactos en `ciclo-revision`, `ciclo-tareas`, `direccion`, `documentacion` y `flujo-ideas`; `consultar-lecciones` en `ciclo-revision`, `ciclo-tareas` y `documentacion`; `priorizar-lineas` en `direccion`, `ciclo-tareas` y `flujo-ideas`; `consultar-decisiones` solo en `ciclo-tareas`; `operar-changelog` solo en `versionado`; `operar-experiencias` solo en `documentacion`.
+  - La mecánica de artefactos no tiene conjunto propio: sus siete piezas —`actualizar-artefactos`, `consultar-artefactos`, `consultar-lecciones`, `consultar-decisiones`, `operar-changelog`, `operar-experiencias`, `priorizar-lineas`— se fusionan en `references/` de cada pieza que las consume (D041); `consultar-artefactos` lleva también las reglas de `actualizar-artefactos`, porque su lectura de reglas apunta a ellas. La distribución por consumo real: el par de artefactos en `ciclo-revision`, `ciclo-tareas`, `direccion`, `documentacion` y `flujo-ideas`; `consultar-lecciones` en `ciclo-revision`, `ciclo-tareas` y `documentacion`; `priorizar-lineas` en `direccion`, `ciclo-tareas` y `flujo-ideas`; `consultar-decisiones` solo en `ciclo-tareas`; `operar-changelog` solo en `versionado`; `operar-experiencias` solo en `documentacion`.
   - `commit` — contiene solo la pieza `commit`.
   - `evidencia` — `investigar`, `prueba-concepto`: obtener evidencia externa o validar hipótesis sin cambiar el sistema.
   - `redaccion` — `revisar-redaccion`, `pulir-escritura`: el corte limpio del ejemplo original; cero dependencias salientes.
@@ -38,7 +38,7 @@ La colección de skills se ofrece hoy como una única unidad de 45 piezas: quien
   - `ciclo-tareas` — `ejecutar-tareas`, `planear-tarea`, `recopilar-contexto`, `evaluar-conectividad`, `planear-implementacion`, `desarrollar-tarea`, `ejecutar-implementacion`, `cerrar-conjunto`, `revisar-implementacion`, más el par de artefactos, `consultar-lecciones`, `consultar-decisiones` y `priorizar-lineas`: el ciclo de desarrollo de una tarea con sus sensores de cierre.
   - `completo` — conjunto de composición pura que depende de todos los demás conjuntos; preserva la adopción completa.
   - Origen: `docs/proposals/006-subpaquetes-por-dominio/propuesta.md`, `docs/epics/007-subpaquetes-por-dominio.md`, `docs/tasks/153-modelo-fronteras-conjuntos.md`
-- **Dependencias declaradas entre conjuntos.** El grafo se extrajo de las invocaciones por nombre y las referencias de archivo en `SKILL.md` y `references/` de las piezas; las menciones en prosa —«cuándo no usar», citas de contexto— no son dependencias. La mecánica de artefactos no genera aristas: viaja integrada inline en cada consumidor:
+- **Dependencias declaradas entre conjuntos.** El grafo se extrajo de las invocaciones por nombre y las referencias de archivo en `SKILL.md` y `references/` de las piezas; las menciones en prosa —«cuándo no usar», citas de contexto— no son dependencias. La mecánica de artefactos no genera aristas: se fusiona en cada consumidor (D041):
   - `flujo-ideas` → `direccion` — `idea-a-tarea` invoca `planificar` en modo promoción tras promocionar borradores.
   - `flujo-ideas` → `evidencia` — `refinar-propuesta` resuelve la evidencia externa con `investigar` y `prueba-concepto` como principio rector: la propuesta no va a revisión con su enfoque pendiente de evidencia.
   - `ciclo-revision` → `commit` — `mejorar-pr` commitea correcciones y `gestionar-pr` redacta mensajes con las reglas de `commit`.
@@ -51,8 +51,8 @@ La colección de skills se ofrece hoy como una única unidad de 45 piezas: quien
   - `ciclo-tareas` → `commit` — `ejecutar-tareas` commitea las escrituras del cierre con `commit`.
   - `commit`, `evidencia`, `redaccion`, `direccion`, `documentacion`, `versionado` → ninguna
   - El grafo no tiene ciclos: `ciclo-tareas` es el sumidero que declara casi toda la colección porque sus sensores de cierre son parte de su contrato; el resto de conjuntos de piezas son fuentes —solo `flujo-ideas` y `ciclo-revision` declaran aristas además del sumidero—.
-- **Integración inline de la mecánica de artefactos:**
-  - Cada conjunto posee su copia de las piezas gestoras que transporta: las copias nacen idénticas pero la divergencia es legítima —cada conjunto puede adaptar la suya a su contexto— y el `PERSONALIZE` de cada conjunto documenta los literales ajustables de las piezas que transporta. No hay hogar canónico ni verificación de identidad.
+- **Fusión de la mecánica de artefactos (D041):**
+  - Cada conjunto posee su copia de las reglas fusionadas que lleva: las copias nacen idénticas pero la divergencia es legítima —cada conjunto puede adaptar la suya a su contexto— y el `PERSONALIZE` de cada conjunto documenta los literales ajustables de las reglas que lleva. No hay hogar canónico ni verificación de identidad.
   - El conflicto de instalación es el mecanismo de visibilidad: el instalador clasifica por contenido —idéntico es no-op aunque lo escribiera otro conjunto; divergente sin propiedad probada es conflicto que el usuario resuelve—, así que una divergencia deliberada emerge como conflicto al instalar varios copropietarios y fuerza la elección. Las copias nacen idénticas: la fricción solo aparece tras una divergencia deliberada.
   - Limitación conocida: la desinstalación retira los archivos registrados del conjunto sin verificar copropiedad —desinstalar un copropietario puede retirar una pieza gestora que otro conjunto aún instalado necesita—. Caso límite aceptado; candidato de mejora para el producto de empaquetado.
 - **Política de versionado** (D038 — versión propia por conjunto, liberación única):
@@ -66,7 +66,7 @@ La colección de skills se ofrece hoy como una única unidad de 45 piezas: quien
 - **Invariantes:**
   - Toda pieza tiene conjunto declarado y la pertenencia es verificable contra la regla de este documento —una pieza nueva declara su conjunto y sus dependencias al entrar a la colección—.
     - Ancla: este documento
-  - Toda necesidad obligatoria que cruza frontera queda resuelta como dependencia declarada o co-ubicación —la mecánica de artefactos se co-ubica como piezas inline—; el grafo entre conjuntos no tiene ciclos —el formato de empaquetado los aborta—.
+  - Toda necesidad obligatoria que cruza frontera queda resuelta como dependencia declarada o co-ubicación —la mecánica de artefactos se fusiona en cada consumidor—; el grafo entre conjuntos no tiene ciclos —el formato de empaquetado los aborta—.
     - Ancla: este documento
   - Toda necesidad deseable no resuelta tiene degradación elegante documentada en la propia pieza —la pieza funciona con solo sus dependencias instaladas—.
     - Ancla: este documento
@@ -85,9 +85,9 @@ La colección de skills se ofrece hoy como una única unidad de 45 piezas: quien
 ## Explicación del dominio
 
 - **Fronteras:**
-  - Dentro: la división de las 45 piezas en conjuntos, sus dependencias declaradas, la política de versionado, las degradaciones y el criterio de composición.
+  - Dentro: la división de las 38 piezas en conjuntos, sus dependencias declaradas, la política de versionado, las degradaciones y el criterio de composición.
   - Fuera: la mecánica del formato de empaquetado —colecciones, manifiestos, resolución transitiva—, que pertenece al producto de empaquetado; los orígenes externos a la colección; el ciclo de vida de liberaciones independientes por conjunto —descartado por la propuesta y confirmado por la política de versionado—; la reescritura de piezas más allá de su frontera.
-  - Relaciones: `ciclo-tareas` es el consumidor mayor —declara casi todos los conjuntos—; la mecánica de artefactos no es un conjunto sino piezas integradas inline en cada consumidor; `redaccion` es consumida opcionalmente por una docena de piezas sin dependencia declarada; `evidencia` es dependencia obligatoria de `flujo-ideas` y `ciclo-tareas` —la resolución de evidencia es principio rector de `refinar-propuesta` y `planear-implementacion`, no un accesorio—.
+  - Relaciones: `ciclo-tareas` es el consumidor mayor —declara casi todos los conjuntos—; la mecánica de artefactos no es un conjunto sino reglas fusionadas en cada consumidor; `redaccion` es consumida opcionalmente por una docena de piezas sin dependencia declarada; `evidencia` es dependencia obligatoria de `flujo-ideas` y `ciclo-tareas` —la resolución de evidencia es principio rector de `refinar-propuesta` y `planear-implementacion`, no un accesorio—.
 - **Decisiones relevantes:**
   - `docs/proposals/006-subpaquetes-por-dominio/propuesta.md` — la propuesta aprobada que origina el dominio.
   - `docs/epics/007-subpaquetes-por-dominio.md` y `docs/prd/007-subpaquetes-por-dominio.md` — la épica y el PRD del conjunto.
@@ -97,4 +97,4 @@ La colección de skills se ofrece hoy como una única unidad de 45 piezas: quien
 ## Estado de salud
 
 - Última revisión: 2026-11-28
-- Divergencias conocidas: el modelo está materializado —los diez conjuntos existen como paquetes en `packages/` con sus manifiestos y la raíz es índice de colección—; la mecánica de artefactos viaja integrada inline desde la disolución del conjunto gestores —la verificación de instalación pasó para cada conjunto y `completo` reproduce byte a byte el árbol anterior a la disolución—; el contenido de las piezas está adaptado a su frontera —sin citas colgadas, con las dependencias obligatorias declaradas y las degradaciones documentadas—.
+- Divergencias conocidas: el modelo está materializado —los diez conjuntos existen como paquetes en `packages/` con sus manifiestos y la raíz es índice de colección—; la mecánica de artefactos se fusiona en los consumidores desde la disolución del conjunto gestores —la instalación de `completo` da 38 piezas y ninguna pieza de artefactos aparece como skill independiente—; el contenido de las piezas está adaptado a su frontera —sin citas colgadas, con las dependencias obligatorias declaradas y las degradaciones documentadas—.
