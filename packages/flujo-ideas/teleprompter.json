@@ -9,6 +9,14 @@
   },
   "install": [
     {
+      "source": "skills/crear-tareas/",
+      "target": ".agents/skills/crear-tareas/"
+    },
+    {
+      "source": "skills/descubrir-problema/",
+      "target": ".agents/skills/descubrir-problema/"
+    },
+    {
       "source": "skills/idea-a-tarea/",
       "target": ".agents/skills/idea-a-tarea/"
     },
@@ -17,20 +25,12 @@
       "target": ".agents/skills/lluvia-de-ideas/"
     },
     {
-      "source": "skills/descubrir-problema/",
-      "target": ".agents/skills/descubrir-problema/"
-    },
-    {
       "source": "skills/proponer-forma-solucion/",
       "target": ".agents/skills/proponer-forma-solucion/"
     },
     {
       "source": "skills/refinar-propuesta/",
       "target": ".agents/skills/refinar-propuesta/"
-    },
-    {
-      "source": "skills/crear-tareas/",
-      "target": ".agents/skills/crear-tareas/"
     }
   ],
   "requires": {
@@ -48,10 +48,6 @@
     },
     {
       "package": "evidencia",
-      "version": ">=0.8.0 <1.0.0"
-    },
-    {
-      "package": "gestores",
       "version": ">=0.8.0 <1.0.0"
     }
   ],

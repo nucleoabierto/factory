@@ -1,6 +1,6 @@
 # Formato y política de agregación del changelog
 
-Material de referencia del skill `mantener-changelog`: la estructura del archivo, los criterios para decidir si un cambio merece entrada y la política de agregación por agrupación. La escritura de esa estructura —inicialización, sección y categorías— es mecánica delegada en `operar-changelog`; esta referencia sostiene el juicio de qué registrar y cómo redactarlo.
+Material de referencia del skill `mantener-changelog`: la estructura del archivo, los criterios para decidir si un cambio merece entrada y la política de agregación por agrupación. La escritura de esa estructura —inicialización, sección y categorías— es mecánica delegada en `operar-changelog` (`references/operar-changelog.md`); esta referencia sostiene el juicio de qué registrar y cómo redactarlo.
 
 ## Estructura del archivo
 

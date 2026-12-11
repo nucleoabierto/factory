@@ -169,3 +169,11 @@
   - Disparadores: dogfooding, .agents/skills, copias instaladas, reinstall, autoinstalación, packages, bootstrap, AGENTS.md, personalización
   - Resumen: Las copias instaladas de las piezas quedan versionadas —el clon trae las skills listas y la copia es el lugar legítimo de la personalización del proyecto—; la sincronía con la fuente en `packages/` la garantiza la regla de `AGENTS.md` que manda reinstalar y commitear el refresco al cerrar toda tarea que las toque, y el lockfile queda fuera por ser estado de máquina.
   - Estado: Aceptada
+- D040-piezas-inline-en-conjuntos.md
+  - Disparadores: gestores, piezas inline, integración inline, conjunto gestores, copias de piezas, arista transitiva, dependencias entre conjuntos, degradación de referencias, conflicto de instalación, divergencia de copias
+  - Resumen: El conjunto gestores deja de ser instalable: cada pieza de la mecánica de artefactos se integra inline en cada conjunto consumidor como copia que el conjunto posee —sin copia canónica—; la divergencia emerge como conflicto al instalar y las referencias a piezas no instaladas se degradan en el texto de la propia pieza.
+  - Estado: Superada por D041
+- D041-piezas-fusionadas-en-references.md
+  - Disparadores: piezas de artefactos, fusión, references, consumidor, piezas independientes, copias de carpeta, gestores, consultar-artefactos, actualizar-artefactos, drift entre copias, duplicación de reglas
+  - Resumen: Las siete piezas de artefactos dejan de ser skills independientes: sus reglas se fusionan en `references/` de cada pieza que las usa, sin duplicar carpetas de skill; cada consumidor lleva su copia, la sincronía entre copias la mantiene el instalador y el coste es duplicación de reglas, no de piezas.
+  - Estado: Aceptada

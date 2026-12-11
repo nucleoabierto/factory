@@ -49,14 +49,14 @@ Instrucciones para que un agente contraste lo que una tarea de desarrollo asume 
 
 ## Procedimiento
 
-1. **Leer el archivo de la tarea** y su sección de contexto —cuya presencia se verifica con «las secciones de la tarea» de `consultar-artefactos`— para fijar qué asume la tarea: archivos, módulos, interfaces o patrones que el objetivo presupone.
+1. **Leer el archivo de la tarea** y su sección de contexto —cuya presencia se verifica con «las secciones de la tarea» de `consultar-artefactos` (`references/consultar-artefactos.md`)— para fijar qué asume la tarea: archivos, módulos, interfaces o patrones que el objetivo presupone.
 2. **Contrastar cada supuesto con el codebase:** para cada elemento que la tarea necesita, verificar que existe y tiene la forma que la tarea espera, usando los archivos ya identificados en el contexto.
 3. **Emitir el veredicto:**
    - `Conectada`: todo lo que la tarea asume existe en el codebase; el sub-flujo puede continuar a la planeación.
    - `Parcialmente conectada`: falta algo. Si lo que falta es absorbible por la propia tarea —un elemento pequeño que la implementación puede crear dentro de su alcance—, se declara en la justificación y el sub-flujo continúa. Si no lo es, el veredicto registrado es `desconectada`.
    - `Desconectada`: lo que falta no es absorbible por la propia tarea; cada brecha declarada se clasifica en el paso siguiente.
 4. **Clasificar cada brecha no absorbible:** si el veredicto es `desconectada`, aplicar el modelo de `references/clasificacion-brechas.md` a cada brecha declarada y emitir su entrada enrutada —qué falta, su `Clase`, su `Destino` y su `Razón`, en la forma que el modelo declara— siguiendo sus casos límite. Una brecha que el modelo no discrimina escala al usuario con la pregunta formulada —qué falta y por qué el modelo no la resuelve— y queda sin clase ni destino hasta que el usuario la resuelve; la pieza espera, no continúa.
-5. **Registrar la sección de conectividad** en el archivo de la tarea —«insertar la sección `conectividad` en la tarea», delegada en `actualizar-artefactos`; queda antes de la de revisión—: el veredicto, la justificación breve, qué falta en los veredictos parcial o desconectado y, en el desconectado, las entradas enrutadas por brecha.
+5. **Registrar la sección de conectividad** en el archivo de la tarea —«insertar la sección `conectividad` en la tarea», delegada en `actualizar-artefactos` (`references/actualizar-artefactos.md`); queda antes de la de revisión—: el veredicto, la justificación breve, qué falta en los veredictos parcial o desconectado y, en el desconectado, las entradas enrutadas por brecha.
 6. **Informar al invocador** del veredicto y, cuando aplique, de las entradas —clase, destino y razón por brecha—, que el invocador lee para decidir si el sub-flujo continúa o se detiene.
 
 ## Finalización

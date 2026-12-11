@@ -4,7 +4,7 @@ Evidencia instala en `.agents/skills/` las piezas que obtienen evidencia —inve
 
 ## Dónde vive cada literal personalizable
 
-Cuando el proyecto destino usa una convención distinta del valor por defecto, el instalador edita el literal en cada archivo que lo contiene. Los literales ajenos a un artefacto viven embebidos en el `SKILL.md` —o `references/`— de cada pieza que los usa; este conjunto no depende de `gestores` y no instala documentos de reglas de artefactos. Los literales de este conjunto:
+Cuando el proyecto destino usa una convención distinta del valor por defecto, el instalador edita el literal en cada archivo que lo contiene. Los literales ajenos a un artefacto viven embebidos en el `SKILL.md` —o `references/`— de cada pieza que los usa; este conjunto no transporta piezas gestoras ni documentos de reglas de artefactos. Los literales de este conjunto:
 
 - `dir_investigaciones` (`docs/research`): `investigar`.
 

@@ -14,7 +14,7 @@ Revisar el conjunto `versionado` como dominio —fronteras, lenguaje ubicuo, inv
 
 ## Dependencias
 
-- Ninguna
+- docs/tasks/157-gestores-inline-conjuntos.md — Integración inline de gestores: debe estar fusionada
 
 ## Entrada
 
