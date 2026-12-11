@@ -4,6 +4,8 @@ Dirección instala en `.agents/skills/` las piezas de dirección del producto �
 
 ## Dónde vive cada literal personalizable
 
+Las piezas de artefactos (`consultar-artefactos`, `actualizar-artefactos`, `consultar-lecciones`, `consultar-decisiones`, `priorizar-lineas`, `operar-changelog` y `operar-experiencias`) no son piezas independientes: su documentación vive en `references/` de cada pieza que las usa, y el instalador edita el literal en todas esas copias.
+
 Cuando el proyecto destino usa una convención distinta del valor por defecto, el instalador edita el literal en cada archivo que lo contiene. Los literales ajenos a un artefacto viven embebidos en el `SKILL.md` —o `references/`— de cada pieza que los usa; los literales de un artefacto viven en su documento de reglas, que viaja dentro de la pieza gestora que lo opera —este conjunto transporta las piezas gestoras que sus piezas consumen—. Los literales de este conjunto:
 
 - `dir_prd` (`docs/prd`) y `prefijo_caso_uso` (`CU`): `mantener-prd`; el directorio también en `planificar`.
@@ -17,20 +19,20 @@ Cuando el proyecto destino usa una convención distinta del valor por defecto, e
 Las piezas no llevan consigo los artefactos de estado: los crean y los mantienen en el repositorio destino. La estructura mínima que asumen, para que el agente instalador la prepare o verifique:
 
 - `TODO.md` — índice de tareas del proyecto. Una línea por tarea con el formato `- [estado] docs/tasks/NNN-slug.md — título breve`, donde el estado es `[ ]` pendiente, `[~]` en progreso, `[r]` en revisión, `[x]` completada o `[!]` bloqueada. Las tareas sueltas viven bajo la sección `## General`; los conjuntos planificados, bajo encabezados `## Hito N: título`; al final, la sección `## Propuestas en revisión` lista las propuestas del flujo de idea a tarea con el marcador `[p]`. Lo operan `actualizar-artefactos` y `consultar-artefactos`, piezas de este conjunto.
-- `docs/priorizaciones/` — escenarios de priorización persistidos por `priorizar-lineas`, pieza de este conjunto.
+- `docs/priorizaciones/` — escenarios de priorización persistidos por `priorizar-lineas`, integrada en las piezas que la usan.
 
 ## Los documentos de reglas de los artefactos
 
 Cada tipo de artefacto tiene un único documento de reglas que declara su ubicación y todos sus literales —formato, marcas, etiquetas, secciones y operaciones—. Está en la pieza gestora dueña de la escritura canónica, que este conjunto transporta, y lo referencian las demás piezas que lo operan:
 
-- El índice de tareas —`TODO.md`, las marcas `[ ] [~] [r] [x] [!] [p]`, las secciones `General`, `Hito N:` y `Propuestas en revisión`, los formatos de línea y de bloqueantes, el comentario `<!-- épica: -->`—: `.agents/skills/actualizar-artefactos/references/indice-tareas.md`.
-- El archivo de tarea, compartido por tareas, propuestas y épicas —`docs/tasks`, los estados y sus etiquetas, `## Estado` de línea única, `## Revisión` con su formato de veredicto y sus actores, las secciones del sub-flujo de desarrollo—: `.agents/skills/actualizar-artefactos/references/tarea.md`.
-- La propuesta —`docs/proposals`, `propuesta.md`, el ciclo de borradores `MM`, la sección `Borradores`, la promoción—: `.agents/skills/actualizar-artefactos/references/propuesta.md`.
-- La épica —`docs/epics`, el estado acumulativo `Planificada`/`Completada`, la sección `Piezas`—: `.agents/skills/actualizar-artefactos/references/epica.md`.
-- La idea persistida —`docs/ideas`, las cabeceras `> **Procesada en:**` y `> **Requiere:**`—: `.agents/skills/actualizar-artefactos/references/idea.md`.
-- Los índices por disparadores —los `README.md` de `docs/decisions` y `docs/lessons` con sus campos `Disparadores`, `Resumen` y `Estado`—: `.agents/skills/consultar-artefactos/references/indice-disparadores.md`.
+- El índice de tareas —`TODO.md`, las marcas `[ ] [~] [r] [x] [!] [p]`, las secciones `General`, `Hito N:` y `Propuestas en revisión`, los formatos de línea y de bloqueantes, el comentario `<!-- épica: -->`—: `references/actualizar-artefactos/indice-tareas.md`.
+- El archivo de tarea, compartido por tareas, propuestas y épicas —`docs/tasks`, los estados y sus etiquetas, `## Estado` de línea única, `## Revisión` con su formato de veredicto y sus actores, las secciones del sub-flujo de desarrollo—: `references/actualizar-artefactos/tarea.md`.
+- La propuesta —`docs/proposals`, `propuesta.md`, el ciclo de borradores `MM`, la sección `Borradores`, la promoción—: `references/actualizar-artefactos/propuesta.md`.
+- La épica —`docs/epics`, el estado acumulativo `Planificada`/`Completada`, la sección `Piezas`—: `references/actualizar-artefactos/epica.md`.
+- La idea persistida —`docs/ideas`, las cabeceras `> **Procesada en:**` y `> **Requiere:**`—: `references/actualizar-artefactos/idea.md`.
+- Los índices por disparadores —los `README.md` de `docs/decisions` y `docs/lessons` con sus campos `Disparadores`, `Resumen` y `Estado`—: `references/consultar-artefactos/indice-disparadores.md`.
 
-La serie numerada de un directorio —prefijo, ancho, cálculo del siguiente— la declara el documento del artefacto que la usa o el consumidor que conoce su convención; la regla general vive en línea en `.agents/skills/consultar-artefactos/SKILL.md`, junto a la operación `siguiente`.
+La serie numerada de un directorio —prefijo, ancho, cálculo del siguiente— la declara el documento del artefacto que la usa o el consumidor que conoce su convención; la regla general vive en línea en `references/consultar-artefactos.md`, junto a la operación `siguiente`.
 
 ## Frontera entre dominio y convención
 
